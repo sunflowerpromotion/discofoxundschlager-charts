@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W48",
   "previous_week": "2026-W47",
-  "updated": "2026-11-28T13:23:07.779657+00:00",
+  "updated": "2026-11-28T21:07:48.847915+00:00",
   "charts": [
     {
       "position": 1,
@@ -53,78 +53,105 @@
     },
     {
       "position": 6,
+      "artist": "Martin Juen",
+      "title": "Es Ist Weihnachten",
+      "plays": 3,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 7,
       "artist": "Sandra Hierzer",
       "title": "Alles Ist Da",
       "plays": 3,
       "previous_position": 122,
-      "movement": 116,
-      "trend": "up"
-    },
-    {
-      "position": 7,
-      "artist": "Airplay",
-      "title": "For Your Love",
-      "plays": 2,
-      "previous_position": 10,
-      "movement": 3,
+      "movement": 115,
       "trend": "up"
     },
     {
       "position": 8,
-      "artist": "Alex Park",
-      "title": "Gib Mir Ehrlichkeit",
-      "plays": 2,
-      "previous_position": 40,
-      "movement": 32,
-      "trend": "up"
+      "artist": "Spielberg",
+      "title": "Weihnachten In Familie",
+      "plays": 3,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 9,
-      "artist": "Belinda Carlisle",
-      "title": "La Luna",
+      "artist": "Airplay",
+      "title": "For Your Love",
       "plays": 2,
-      "previous_position": 140,
-      "movement": 131,
-      "trend": "up"
-    },
-    {
-      "position": 10,
-      "artist": "Bomb The Bass",
-      "title": "Beat Dis",
-      "plays": 2,
-      "previous_position": 11,
+      "previous_position": 10,
       "movement": 1,
       "trend": "up"
     },
     {
-      "position": 11,
-      "artist": "Boney M.",
-      "title": "Going Back West",
+      "position": 10,
+      "artist": "Alex Park",
+      "title": "Gib Mir Ehrlichkeit",
       "plays": 2,
-      "previous_position": 2,
-      "movement": -9,
-      "trend": "down"
-    },
-    {
-      "position": 12,
-      "artist": "D. White",
-      "title": "Follow Me",
-      "plays": 2,
-      "previous_position": 42,
+      "previous_position": 40,
       "movement": 30,
       "trend": "up"
     },
     {
+      "position": 11,
+      "artist": "Belinda Carlisle",
+      "title": "La Luna",
+      "plays": 2,
+      "previous_position": 140,
+      "movement": 129,
+      "trend": "up"
+    },
+    {
+      "position": 12,
+      "artist": "Bomb The Bass",
+      "title": "Beat Dis",
+      "plays": 2,
+      "previous_position": 11,
+      "movement": -1,
+      "trend": "down"
+    },
+    {
       "position": 13,
+      "artist": "Boney M.",
+      "title": "Going Back West",
+      "plays": 2,
+      "previous_position": 2,
+      "movement": -11,
+      "trend": "down"
+    },
+    {
+      "position": 14,
+      "artist": "D. White",
+      "title": "Follow Me",
+      "plays": 2,
+      "previous_position": 42,
+      "movement": 28,
+      "trend": "up"
+    },
+    {
+      "position": 15,
       "artist": "Esther Graf",
       "title": "Kippenlänge",
       "plays": 2,
       "previous_position": 31,
-      "movement": 18,
+      "movement": 16,
       "trend": "up"
     },
     {
-      "position": 14,
+      "position": 16,
+      "artist": "Familie Trovato",
+      "title": "Weihnachten Ohne Dich",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 17,
       "artist": "ID",
       "title": "ID",
       "plays": 2,
@@ -133,16 +160,16 @@
       "trend": "new"
     },
     {
-      "position": 15,
+      "position": 18,
       "artist": "ID",
       "title": "Maxi (KI generiert)",
       "plays": 2,
       "previous_position": 3,
-      "movement": -12,
+      "movement": -15,
       "trend": "down"
     },
     {
-      "position": 16,
+      "position": 19,
       "artist": "Johannes Besendorfer",
       "title": "A Weihnacht Wie Damals",
       "plays": 2,
@@ -151,39 +178,12 @@
       "trend": "new"
     },
     {
-      "position": 17,
+      "position": 20,
       "artist": "John Christian",
       "title": "Ebony Eyes",
       "plays": 2,
       "previous_position": 81,
-      "movement": 64,
-      "trend": "up"
-    },
-    {
-      "position": 18,
-      "artist": "Joy",
-      "title": "Touch By Touch",
-      "plays": 2,
-      "previous_position": 35,
-      "movement": 17,
-      "trend": "up"
-    },
-    {
-      "position": 19,
-      "artist": "Kreis & Quer",
-      "title": "Fliegen",
-      "plays": 2,
-      "previous_position": 33,
-      "movement": 14,
-      "trend": "up"
-    },
-    {
-      "position": 20,
-      "artist": "Kreis & Quer",
-      "title": "Señorita",
-      "plays": 2,
-      "previous_position": 21,
-      "movement": 1,
+      "movement": 61,
       "trend": "up"
     }
   ]
