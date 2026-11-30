@@ -2,189 +2,72 @@
   "station": "discofoxundschlager",
   "station_url": "https://laut.fm/discofoxundschlager",
   "title": "Discofox & Schlager Charts",
-  "week": "2026-W48",
-  "previous_week": "2026-W47",
-  "updated": "2026-11-29T18:40:42.805472+00:00",
+  "week": "2026-W49",
+  "previous_week": "2026-W48",
+  "updated": "2026-11-30T00:48:02.947287+00:00",
   "charts": [
     {
       "position": 1,
-      "artist": "Gilbert Brodar",
-      "title": "Wahnsinn",
-      "plays": 4,
-      "previous_position": 5,
-      "movement": 4,
-      "trend": "up"
+      "artist": "Andrea Berg",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 2,
-      "artist": "Alin Coen",
-      "title": "Bis Bald",
-      "plays": 3,
-      "previous_position": 39,
-      "movement": 37,
-      "trend": "up"
+      "artist": "Fantasy",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 3,
-      "artist": "Dominik Baumer",
-      "title": "Grenzen Verschieben",
-      "plays": 3,
-      "previous_position": 77,
-      "movement": 74,
-      "trend": "up"
+      "artist": "Lisa & Leander",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 4,
-      "artist": "Frank Brenner",
-      "title": "Vorbei",
-      "plays": 3,
-      "previous_position": 32,
-      "movement": 28,
+      "artist": "Marco Kloss",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": 127,
+      "movement": 123,
       "trend": "up"
     },
     {
       "position": 5,
-      "artist": "Helen",
-      "title": "I Love You",
-      "plays": 3,
-      "previous_position": 12,
-      "movement": 7,
+      "artist": "Maria Voskania",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": 131,
+      "movement": 126,
       "trend": "up"
     },
     {
       "position": 6,
-      "artist": "ID",
+      "artist": "Oliver Frank",
       "title": "ID",
-      "plays": 3,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
+      "plays": 1,
+      "previous_position": 128,
+      "movement": 122,
+      "trend": "up"
     },
     {
       "position": 7,
-      "artist": "Martin Juen",
-      "title": "Es Ist Weihnachten",
-      "plays": 3,
+      "artist": "Sabrina Stern",
+      "title": "ID",
+      "plays": 1,
       "previous_position": null,
       "movement": null,
       "trend": "new"
-    },
-    {
-      "position": 8,
-      "artist": "Sandra Hierzer",
-      "title": "Alles Ist Da",
-      "plays": 3,
-      "previous_position": 122,
-      "movement": 114,
-      "trend": "up"
-    },
-    {
-      "position": 9,
-      "artist": "Spielberg",
-      "title": "Weihnachten In Familie",
-      "plays": 3,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 10,
-      "artist": "Airplay",
-      "title": "For Your Love",
-      "plays": 2,
-      "previous_position": 10,
-      "movement": 0,
-      "trend": "same"
-    },
-    {
-      "position": 11,
-      "artist": "Alex Park",
-      "title": "Gib Mir Ehrlichkeit",
-      "plays": 2,
-      "previous_position": 40,
-      "movement": 29,
-      "trend": "up"
-    },
-    {
-      "position": 12,
-      "artist": "Belinda Carlisle",
-      "title": "La Luna",
-      "plays": 2,
-      "previous_position": 140,
-      "movement": 128,
-      "trend": "up"
-    },
-    {
-      "position": 13,
-      "artist": "Bomb The Bass",
-      "title": "Beat Dis",
-      "plays": 2,
-      "previous_position": 11,
-      "movement": -2,
-      "trend": "down"
-    },
-    {
-      "position": 14,
-      "artist": "Boney M.",
-      "title": "Going Back West",
-      "plays": 2,
-      "previous_position": 2,
-      "movement": -12,
-      "trend": "down"
-    },
-    {
-      "position": 15,
-      "artist": "D. White",
-      "title": "Follow Me",
-      "plays": 2,
-      "previous_position": 42,
-      "movement": 27,
-      "trend": "up"
-    },
-    {
-      "position": 16,
-      "artist": "Esther Graf",
-      "title": "Kippenlänge",
-      "plays": 2,
-      "previous_position": 31,
-      "movement": 15,
-      "trend": "up"
-    },
-    {
-      "position": 17,
-      "artist": "Familie Trovato",
-      "title": "Weihnachten Ohne Dich",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 18,
-      "artist": "ID",
-      "title": "Maxi (KI generiert)",
-      "plays": 2,
-      "previous_position": 3,
-      "movement": -15,
-      "trend": "down"
-    },
-    {
-      "position": 19,
-      "artist": "Johannes Besendorfer",
-      "title": "A Weihnacht Wie Damals",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 20,
-      "artist": "John Christian",
-      "title": "Ebony Eyes",
-      "plays": 2,
-      "previous_position": 81,
-      "movement": 61,
-      "trend": "up"
     }
   ]
 }
