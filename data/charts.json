@@ -4,10 +4,37 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W49",
   "previous_week": "2026-W48",
-  "updated": "2026-12-01T11:03:56.342838+00:00",
+  "updated": "2026-12-02T08:51:06.743273+00:00",
   "charts": [
     {
       "position": 1,
+      "artist": "Pussycat",
+      "title": "Mississippi",
+      "plays": 2,
+      "previous_position": 53,
+      "movement": 52,
+      "trend": "up"
+    },
+    {
+      "position": 2,
+      "artist": "The Hollies",
+      "title": "The Air That I Breathe",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 3,
+      "artist": "Alicia Bridges",
+      "title": "I Love The Nightlife",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 4,
       "artist": "Andre Busse",
       "title": "ID",
       "plays": 1,
@@ -16,7 +43,7 @@
       "trend": "new"
     },
     {
-      "position": 2,
+      "position": 5,
       "artist": "Andrea Berg",
       "title": "ID",
       "plays": 1,
@@ -25,16 +52,25 @@
       "trend": "new"
     },
     {
-      "position": 3,
+      "position": 6,
+      "artist": "Bob Seger",
+      "title": "Still The Same",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 7,
       "artist": "Bucks Fizz",
       "title": "Making Your Mind Up",
       "plays": 1,
       "previous_position": 48,
-      "movement": 45,
+      "movement": 41,
       "trend": "up"
     },
     {
-      "position": 4,
+      "position": 8,
       "artist": "C.C.Catch",
       "title": "Stay",
       "plays": 1,
@@ -43,7 +79,7 @@
       "trend": "new"
     },
     {
-      "position": 5,
+      "position": 9,
       "artist": "Cliff Wedge",
       "title": "With A Broken Heart",
       "plays": 1,
@@ -52,34 +88,34 @@
       "trend": "new"
     },
     {
-      "position": 6,
+      "position": 10,
       "artist": "Eagles",
       "title": "One Of These Nights",
       "plays": 1,
       "previous_position": 49,
-      "movement": 43,
+      "movement": 39,
       "trend": "up"
     },
     {
-      "position": 7,
+      "position": 11,
       "artist": "Exile",
       "title": "Kiss You All Over",
       "plays": 1,
       "previous_position": 55,
-      "movement": 48,
+      "movement": 44,
       "trend": "up"
     },
     {
-      "position": 8,
+      "position": 12,
       "artist": "Facts & Fiction",
       "title": "Give Me The Night",
       "plays": 1,
       "previous_position": 71,
-      "movement": 63,
+      "movement": 59,
       "trend": "up"
     },
     {
-      "position": 9,
+      "position": 13,
       "artist": "Family United",
       "title": "ID",
       "plays": 1,
@@ -88,7 +124,7 @@
       "trend": "new"
     },
     {
-      "position": 10,
+      "position": 14,
       "artist": "Fancy",
       "title": "Slice Me Nice",
       "plays": 1,
@@ -97,7 +133,7 @@
       "trend": "new"
     },
     {
-      "position": 11,
+      "position": 15,
       "artist": "Fantasy",
       "title": "ID",
       "plays": 1,
@@ -106,7 +142,16 @@
       "trend": "new"
     },
     {
-      "position": 12,
+      "position": 16,
+      "artist": "Harpo",
+      "title": "Moviestar",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 17,
       "artist": "Johannes Besendorfer",
       "title": "ID",
       "plays": 1,
@@ -115,7 +160,7 @@
       "trend": "new"
     },
     {
-      "position": 13,
+      "position": 18,
       "artist": "K.B.Caps",
       "title": "Do You Really Need Me",
       "plays": 1,
@@ -124,7 +169,7 @@
       "trend": "new"
     },
     {
-      "position": 14,
+      "position": 19,
       "artist": "L-Milla",
       "title": "The Night",
       "plays": 1,
@@ -133,53 +178,8 @@
       "trend": "new"
     },
     {
-      "position": 15,
-      "artist": "Lisa & Leander",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 16,
-      "artist": "London Boys",
-      "title": "Harlem Desire",
-      "plays": 1,
-      "previous_position": 120,
-      "movement": 104,
-      "trend": "up"
-    },
-    {
-      "position": 17,
-      "artist": "Marco Kloss",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": 127,
-      "movement": 110,
-      "trend": "up"
-    },
-    {
-      "position": 18,
-      "artist": "Maria Voskania",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": 131,
-      "movement": 113,
-      "trend": "up"
-    },
-    {
-      "position": 19,
-      "artist": "Markus Göttler",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
       "position": 20,
-      "artist": "Martin Juen",
+      "artist": "Lisa & Leander",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
