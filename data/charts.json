@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W49",
   "previous_week": "2026-W48",
-  "updated": "2026-12-04T07:15:25.717051+00:00",
+  "updated": "2026-12-04T16:01:26.573521+00:00",
   "charts": [
     {
       "position": 1,
@@ -98,6 +98,15 @@
     },
     {
       "position": 11,
+      "artist": "Alicja",
+      "title": "So Wonderful",
+      "plays": 1,
+      "previous_position": 68,
+      "movement": 57,
+      "trend": "up"
+    },
+    {
+      "position": 12,
       "artist": "Andre Busse",
       "title": "ID",
       "plays": 1,
@@ -106,7 +115,7 @@
       "trend": "new"
     },
     {
-      "position": 12,
+      "position": 13,
       "artist": "Andrea Berg",
       "title": "ID",
       "plays": 1,
@@ -115,25 +124,43 @@
       "trend": "new"
     },
     {
-      "position": 13,
+      "position": 14,
       "artist": "Baby's Gang",
       "title": "Happy Song",
       "plays": 1,
       "previous_position": 139,
-      "movement": 126,
-      "trend": "up"
-    },
-    {
-      "position": 14,
-      "artist": "Bad Boys Blue",
-      "title": "I Wanna Hear Your Heartbeat",
-      "plays": 1,
-      "previous_position": 140,
-      "movement": 126,
+      "movement": 125,
       "trend": "up"
     },
     {
       "position": 15,
+      "artist": "Bad Boys Blue",
+      "title": "I Wanna Hear Your Heartbeat",
+      "plays": 1,
+      "previous_position": 140,
+      "movement": 125,
+      "trend": "up"
+    },
+    {
+      "position": 16,
+      "artist": "Beloved",
+      "title": "Sweet Harmony",
+      "plays": 1,
+      "previous_position": 73,
+      "movement": 57,
+      "trend": "up"
+    },
+    {
+      "position": 17,
+      "artist": "Bernie Paul",
+      "title": "Azttenzione Go Go Radio",
+      "plays": 1,
+      "previous_position": 72,
+      "movement": 55,
+      "trend": "up"
+    },
+    {
+      "position": 18,
       "artist": "Bob Seger",
       "title": "Still The Same",
       "plays": 1,
@@ -142,48 +169,21 @@
       "trend": "new"
     },
     {
-      "position": 16,
+      "position": 19,
+      "artist": "Boney M.",
+      "title": "Going Back West",
+      "plays": 1,
+      "previous_position": 19,
+      "movement": 0,
+      "trend": "same"
+    },
+    {
+      "position": 20,
       "artist": "Bucks Fizz",
       "title": "Making Your Mind Up",
       "plays": 1,
       "previous_position": 48,
-      "movement": 32,
-      "trend": "up"
-    },
-    {
-      "position": 17,
-      "artist": "C.C.Catch",
-      "title": "Stay",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 18,
-      "artist": "C.C.Catch",
-      "title": "You Can Be My Lucky Star Tonight",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 19,
-      "artist": "Cliff Wedge",
-      "title": "With A Broken Heart",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 20,
-      "artist": "Eagles",
-      "title": "One Of These Nights",
-      "plays": 1,
-      "previous_position": 49,
-      "movement": 29,
+      "movement": 28,
       "trend": "up"
     }
   ]
