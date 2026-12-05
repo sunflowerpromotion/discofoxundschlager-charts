@@ -4,37 +4,55 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W49",
   "previous_week": "2026-W48",
-  "updated": "2026-12-05T13:27:37.556683+00:00",
+  "updated": "2026-12-05T21:24:55.703927+00:00",
   "charts": [
     {
       "position": 1,
+      "artist": "Markus Göttler",
+      "title": "ID",
+      "plays": 3,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 2,
       "artist": "Baby's Gang",
       "title": "Happy Song",
       "plays": 2,
       "previous_position": 139,
-      "movement": 138,
-      "trend": "up"
-    },
-    {
-      "position": 2,
-      "artist": "Exile",
-      "title": "Kiss You All Over",
-      "plays": 2,
-      "previous_position": 55,
-      "movement": 53,
+      "movement": 137,
       "trend": "up"
     },
     {
       "position": 3,
-      "artist": "Facts & Fiction",
-      "title": "Give Me The Night",
+      "artist": "Exile",
+      "title": "Kiss You All Over",
       "plays": 2,
-      "previous_position": 71,
-      "movement": 68,
+      "previous_position": 55,
+      "movement": 52,
       "trend": "up"
     },
     {
       "position": 4,
+      "artist": "Facts & Fiction",
+      "title": "Give Me The Night",
+      "plays": 2,
+      "previous_position": 71,
+      "movement": 67,
+      "trend": "up"
+    },
+    {
+      "position": 5,
+      "artist": "Family United",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 6,
       "artist": "Fancy",
       "title": "Slice Me Nice",
       "plays": 2,
@@ -43,7 +61,16 @@
       "trend": "new"
     },
     {
-      "position": 5,
+      "position": 7,
+      "artist": "Hansy Vogt",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 8,
       "artist": "K.B.Caps",
       "title": "Do You Really Need Me",
       "plays": 2,
@@ -52,7 +79,7 @@
       "trend": "new"
     },
     {
-      "position": 6,
+      "position": 9,
       "artist": "L-Milla",
       "title": "The Night",
       "plays": 2,
@@ -61,7 +88,7 @@
       "trend": "new"
     },
     {
-      "position": 7,
+      "position": 10,
       "artist": "London Boys",
       "title": "Requiem",
       "plays": 2,
@@ -70,8 +97,8 @@
       "trend": "new"
     },
     {
-      "position": 8,
-      "artist": "Markus Göttler",
+      "position": 11,
+      "artist": "Marc Andrae",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -79,34 +106,52 @@
       "trend": "new"
     },
     {
-      "position": 9,
+      "position": 12,
+      "artist": "Martin Juen",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 13,
       "artist": "Pussycat",
       "title": "Mississippi",
       "plays": 2,
       "previous_position": 53,
-      "movement": 44,
+      "movement": 40,
       "trend": "up"
     },
     {
-      "position": 10,
+      "position": 14,
       "artist": "Savage",
       "title": "Only You",
       "plays": 2,
       "previous_position": 122,
-      "movement": 112,
+      "movement": 108,
       "trend": "up"
     },
     {
-      "position": 11,
+      "position": 15,
       "artist": "Silent Circle",
       "title": "I Am Your Believer",
       "plays": 2,
       "previous_position": 105,
-      "movement": 94,
+      "movement": 90,
       "trend": "up"
     },
     {
-      "position": 12,
+      "position": 16,
+      "artist": "Spielberg",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 17,
       "artist": "The Hollies",
       "title": "The Air That I Breathe",
       "plays": 2,
@@ -115,7 +160,7 @@
       "trend": "new"
     },
     {
-      "position": 13,
+      "position": 18,
       "artist": "Al Jarreau",
       "title": "Your Song",
       "plays": 1,
@@ -124,7 +169,7 @@
       "trend": "new"
     },
     {
-      "position": 14,
+      "position": 19,
       "artist": "Alex Blue",
       "title": "ID",
       "plays": 1,
@@ -133,58 +178,13 @@
       "trend": "new"
     },
     {
-      "position": 15,
+      "position": 20,
       "artist": "Alicia Bridges",
       "title": "I Love The Nightlife",
       "plays": 1,
       "previous_position": null,
       "movement": null,
       "trend": "new"
-    },
-    {
-      "position": 16,
-      "artist": "Alicja",
-      "title": "So Wonderful",
-      "plays": 1,
-      "previous_position": 68,
-      "movement": 52,
-      "trend": "up"
-    },
-    {
-      "position": 17,
-      "artist": "Andre Busse",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 18,
-      "artist": "Andrea Berg",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 19,
-      "artist": "Astrid Gnoyke",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 20,
-      "artist": "Bad Boys Blue",
-      "title": "Come Back And Stay",
-      "plays": 1,
-      "previous_position": 119,
-      "movement": 99,
-      "trend": "up"
     }
   ]
 }
