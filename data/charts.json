@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W49",
   "previous_week": "2026-W48",
-  "updated": "2026-12-06T10:47:28.736246+00:00",
+  "updated": "2026-12-06T18:54:59.677091+00:00",
   "charts": [
     {
       "position": 1,
@@ -98,6 +98,15 @@
     },
     {
       "position": 11,
+      "artist": "Jenny van Bree",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 12,
       "artist": "L-Milla",
       "title": "The Night",
       "plays": 2,
@@ -106,16 +115,16 @@
       "trend": "new"
     },
     {
-      "position": 12,
+      "position": 13,
       "artist": "London Boys",
       "title": "Harlem Desire",
       "plays": 2,
       "previous_position": 120,
-      "movement": 108,
+      "movement": 107,
       "trend": "up"
     },
     {
-      "position": 13,
+      "position": 14,
       "artist": "London Boys",
       "title": "Requiem",
       "plays": 2,
@@ -124,7 +133,7 @@
       "trend": "new"
     },
     {
-      "position": 14,
+      "position": 15,
       "artist": "Marc Andrae",
       "title": "ID",
       "plays": 2,
@@ -133,7 +142,7 @@
       "trend": "new"
     },
     {
-      "position": 15,
+      "position": 16,
       "artist": "Martin Juen",
       "title": "ID",
       "plays": 2,
@@ -142,7 +151,7 @@
       "trend": "new"
     },
     {
-      "position": 16,
+      "position": 17,
       "artist": "NdeeN",
       "title": "ID",
       "plays": 2,
@@ -151,7 +160,7 @@
       "trend": "new"
     },
     {
-      "position": 17,
+      "position": 18,
       "artist": "Nicole Conring",
       "title": "ID",
       "plays": 2,
@@ -160,30 +169,21 @@
       "trend": "new"
     },
     {
-      "position": 18,
+      "position": 19,
       "artist": "Pussycat",
       "title": "Mississippi",
       "plays": 2,
       "previous_position": 53,
-      "movement": 35,
-      "trend": "up"
-    },
-    {
-      "position": 19,
-      "artist": "Savage",
-      "title": "Only You",
-      "plays": 2,
-      "previous_position": 122,
-      "movement": 103,
+      "movement": 34,
       "trend": "up"
     },
     {
       "position": 20,
-      "artist": "Silent Circle",
-      "title": "I Am Your Believer",
+      "artist": "Savage",
+      "title": "Only You",
       "plays": 2,
-      "previous_position": 105,
-      "movement": 85,
+      "previous_position": 122,
+      "movement": 102,
       "trend": "up"
     }
   ]
