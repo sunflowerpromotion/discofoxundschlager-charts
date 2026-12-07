@@ -2,189 +2,81 @@
   "station": "discofoxundschlager",
   "station_url": "https://laut.fm/discofoxundschlager",
   "title": "Discofox & Schlager Charts",
-  "week": "2026-W49",
-  "previous_week": "2026-W48",
-  "updated": "2026-12-06T18:54:59.677091+00:00",
+  "week": "2026-W50",
+  "previous_week": "2026-W49",
+  "updated": "2026-12-07T00:53:00.213166+00:00",
   "charts": [
     {
       "position": 1,
-      "artist": "K.B.Caps",
-      "title": "Do You Really Need Me",
-      "plays": 3,
+      "artist": "AB",
+      "title": "ID",
+      "plays": 1,
       "previous_position": null,
       "movement": null,
       "trend": "new"
     },
     {
       "position": 2,
-      "artist": "Markus Göttler",
+      "artist": "F",
       "title": "ID",
-      "plays": 3,
+      "plays": 1,
       "previous_position": null,
       "movement": null,
       "trend": "new"
     },
     {
       "position": 3,
-      "artist": "Baby's Gang",
-      "title": "Happy Song",
-      "plays": 2,
-      "previous_position": 139,
-      "movement": 136,
-      "trend": "up"
+      "artist": "FL",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 4,
-      "artist": "C.C.Catch",
-      "title": "You Can Be My Lucky Star Tonight",
-      "plays": 2,
+      "artist": "L&L",
+      "title": "ID",
+      "plays": 1,
       "previous_position": null,
       "movement": null,
       "trend": "new"
     },
     {
       "position": 5,
-      "artist": "Exile",
-      "title": "Kiss You All Over",
-      "plays": 2,
-      "previous_position": 55,
-      "movement": 50,
-      "trend": "up"
+      "artist": "MB",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 6,
-      "artist": "Facts & Fiction",
-      "title": "Give Me The Night",
-      "plays": 2,
-      "previous_position": 71,
-      "movement": 65,
-      "trend": "up"
+      "artist": "MV",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 7,
-      "artist": "Family United",
+      "artist": "OF",
       "title": "ID",
-      "plays": 2,
+      "plays": 1,
       "previous_position": null,
       "movement": null,
       "trend": "new"
     },
     {
       "position": 8,
-      "artist": "Fancy",
-      "title": "Slice Me Nice",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 9,
-      "artist": "Gilbert Brodar",
+      "artist": "SSt",
       "title": "ID",
-      "plays": 2,
+      "plays": 1,
       "previous_position": null,
       "movement": null,
       "trend": "new"
-    },
-    {
-      "position": 10,
-      "artist": "Hansy Vogt",
-      "title": "ID",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 11,
-      "artist": "Jenny van Bree",
-      "title": "ID",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 12,
-      "artist": "L-Milla",
-      "title": "The Night",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 13,
-      "artist": "London Boys",
-      "title": "Harlem Desire",
-      "plays": 2,
-      "previous_position": 120,
-      "movement": 107,
-      "trend": "up"
-    },
-    {
-      "position": 14,
-      "artist": "London Boys",
-      "title": "Requiem",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 15,
-      "artist": "Marc Andrae",
-      "title": "ID",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 16,
-      "artist": "Martin Juen",
-      "title": "ID",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 17,
-      "artist": "NdeeN",
-      "title": "ID",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 18,
-      "artist": "Nicole Conring",
-      "title": "ID",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 19,
-      "artist": "Pussycat",
-      "title": "Mississippi",
-      "plays": 2,
-      "previous_position": 53,
-      "movement": 34,
-      "trend": "up"
-    },
-    {
-      "position": 20,
-      "artist": "Savage",
-      "title": "Only You",
-      "plays": 2,
-      "previous_position": 122,
-      "movement": 102,
-      "trend": "up"
     }
   ]
 }
