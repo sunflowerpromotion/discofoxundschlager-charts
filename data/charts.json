@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W50",
   "previous_week": "2026-W49",
-  "updated": "2026-12-07T09:13:05.230289+00:00",
+  "updated": "2026-12-07T22:54:52.484215+00:00",
   "charts": [
     {
       "position": 1,
@@ -17,15 +17,24 @@
     },
     {
       "position": 2,
+      "artist": "AG",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 3,
       "artist": "Al Jarreau",
       "title": "Your Song",
       "plays": 1,
       "previous_position": 62,
-      "movement": 60,
+      "movement": 59,
       "trend": "up"
     },
     {
-      "position": 3,
+      "position": 4,
       "artist": "David Dundas",
       "title": "Jeans On",
       "plays": 1,
@@ -34,17 +43,8 @@
       "trend": "new"
     },
     {
-      "position": 4,
-      "artist": "F",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
       "position": 5,
-      "artist": "FL",
+      "artist": "DT",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -53,25 +53,25 @@
     },
     {
       "position": 6,
-      "artist": "George McCrae",
-      "title": "Rock Your Baby",
+      "artist": "F",
+      "title": "ID",
       "plays": 1,
-      "previous_position": 66,
-      "movement": 60,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 7,
-      "artist": "Gilbert O'Sullivan",
-      "title": "Get Down",
+      "artist": "FL",
+      "title": "ID",
       "plays": 1,
-      "previous_position": 60,
-      "movement": 53,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 8,
-      "artist": "L&L",
+      "artist": "FT",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -80,25 +80,25 @@
     },
     {
       "position": 9,
-      "artist": "MB",
-      "title": "ID",
+      "artist": "George McCrae",
+      "title": "Rock Your Baby",
       "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
+      "previous_position": 66,
+      "movement": 57,
+      "trend": "up"
     },
     {
       "position": 10,
-      "artist": "MV",
-      "title": "ID",
+      "artist": "Gilbert O'Sullivan",
+      "title": "Get Down",
       "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
+      "previous_position": 60,
+      "movement": 50,
+      "trend": "up"
     },
     {
       "position": 11,
-      "artist": "OF",
+      "artist": "JH",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -107,34 +107,34 @@
     },
     {
       "position": 12,
-      "artist": "Orleans",
-      "title": "Dance With Me",
+      "artist": "L&L",
+      "title": "ID",
       "plays": 1,
-      "previous_position": 63,
-      "movement": 51,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 13,
-      "artist": "Sailor",
-      "title": "Girls, Girls, Girls!",
+      "artist": "L&M",
+      "title": "ID",
       "plays": 1,
-      "previous_position": 65,
-      "movement": 52,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 14,
-      "artist": "Sister Sledge",
-      "title": "We Are Family",
+      "artist": "MA",
+      "title": "ID",
       "plays": 1,
-      "previous_position": 35,
-      "movement": 21,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 15,
-      "artist": "SSt",
+      "artist": "MB",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -143,20 +143,47 @@
     },
     {
       "position": 16,
-      "artist": "The Doobie Brothers",
-      "title": "Listen To The Music",
+      "artist": "MG",
+      "title": "ID",
       "plays": 1,
-      "previous_position": 50,
-      "movement": 34,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 17,
-      "artist": "The New Seekers",
-      "title": "Never Ending Song Of Love",
+      "artist": "MV",
+      "title": "ID",
       "plays": 1,
-      "previous_position": 34,
-      "movement": 17,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 18,
+      "artist": "OF",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 19,
+      "artist": "OH",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 20,
+      "artist": "Orleans",
+      "title": "Dance With Me",
+      "plays": 1,
+      "previous_position": 63,
+      "movement": 43,
       "trend": "up"
     }
   ]
