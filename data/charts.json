@@ -4,13 +4,13 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W50",
   "previous_week": "2026-W49",
-  "updated": "2026-12-07T22:54:52.484215+00:00",
+  "updated": "2026-12-08T07:59:20.460302+00:00",
   "charts": [
     {
       "position": 1,
       "artist": "AB",
       "title": "ID",
-      "plays": 1,
+      "plays": 2,
       "previous_position": null,
       "movement": null,
       "trend": "new"
@@ -35,8 +35,8 @@
     },
     {
       "position": 4,
-      "artist": "David Dundas",
-      "title": "Jeans On",
+      "artist": "BCR",
+      "title": "ID",
       "plays": 1,
       "previous_position": null,
       "movement": null,
@@ -44,7 +44,7 @@
     },
     {
       "position": 5,
-      "artist": "DT",
+      "artist": "BS",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -53,7 +53,7 @@
     },
     {
       "position": 6,
-      "artist": "F",
+      "artist": "CR",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -62,8 +62,8 @@
     },
     {
       "position": 7,
-      "artist": "FL",
-      "title": "ID",
+      "artist": "David Dundas",
+      "title": "Jeans On",
       "plays": 1,
       "previous_position": null,
       "movement": null,
@@ -71,7 +71,7 @@
     },
     {
       "position": 8,
-      "artist": "FT",
+      "artist": "DT",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -80,25 +80,25 @@
     },
     {
       "position": 9,
-      "artist": "George McCrae",
-      "title": "Rock Your Baby",
+      "artist": "EL",
+      "title": "ID",
       "plays": 1,
-      "previous_position": 66,
-      "movement": 57,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 10,
-      "artist": "Gilbert O'Sullivan",
-      "title": "Get Down",
+      "artist": "F",
+      "title": "ID",
       "plays": 1,
-      "previous_position": 60,
-      "movement": 50,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 11,
-      "artist": "JH",
+      "artist": "FL",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -107,7 +107,7 @@
     },
     {
       "position": 12,
-      "artist": "L&L",
+      "artist": "FT",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -116,25 +116,25 @@
     },
     {
       "position": 13,
-      "artist": "L&M",
-      "title": "ID",
+      "artist": "George McCrae",
+      "title": "Rock Your Baby",
       "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
+      "previous_position": 66,
+      "movement": 53,
+      "trend": "up"
     },
     {
       "position": 14,
-      "artist": "MA",
-      "title": "ID",
+      "artist": "Gilbert O'Sullivan",
+      "title": "Get Down",
       "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
+      "previous_position": 60,
+      "movement": 46,
+      "trend": "up"
     },
     {
       "position": 15,
-      "artist": "MB",
+      "artist": "GMC",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -143,7 +143,7 @@
     },
     {
       "position": 16,
-      "artist": "MG",
+      "artist": "H",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -152,7 +152,7 @@
     },
     {
       "position": 17,
-      "artist": "MV",
+      "artist": "JH",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -161,7 +161,7 @@
     },
     {
       "position": 18,
-      "artist": "OF",
+      "artist": "L&L",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -170,7 +170,7 @@
     },
     {
       "position": 19,
-      "artist": "OH",
+      "artist": "L&M",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -179,12 +179,12 @@
     },
     {
       "position": 20,
-      "artist": "Orleans",
-      "title": "Dance With Me",
+      "artist": "LG",
+      "title": "ID",
       "plays": 1,
-      "previous_position": 63,
-      "movement": 43,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     }
   ]
 }
