@@ -4,13 +4,13 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W50",
   "previous_week": "2026-W49",
-  "updated": "2026-12-08T07:59:20.460302+00:00",
+  "updated": "2026-12-08T20:13:13.490108+00:00",
   "charts": [
     {
       "position": 1,
       "artist": "AB",
       "title": "ID",
-      "plays": 2,
+      "plays": 3,
       "previous_position": null,
       "movement": null,
       "trend": "new"
@@ -53,7 +53,7 @@
     },
     {
       "position": 6,
-      "artist": "CR",
+      "artist": "Co",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -62,6 +62,15 @@
     },
     {
       "position": 7,
+      "artist": "CR",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 8,
       "artist": "David Dundas",
       "title": "Jeans On",
       "plays": 1,
@@ -70,17 +79,8 @@
       "trend": "new"
     },
     {
-      "position": 8,
-      "artist": "DT",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
       "position": 9,
-      "artist": "EL",
+      "artist": "DD",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -89,7 +89,7 @@
     },
     {
       "position": 10,
-      "artist": "F",
+      "artist": "DFL&B",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -98,7 +98,7 @@
     },
     {
       "position": 11,
-      "artist": "FL",
+      "artist": "DT",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -107,7 +107,7 @@
     },
     {
       "position": 12,
-      "artist": "FT",
+      "artist": "EL",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -116,25 +116,25 @@
     },
     {
       "position": 13,
-      "artist": "George McCrae",
-      "title": "Rock Your Baby",
+      "artist": "F",
+      "title": "ID",
       "plays": 1,
-      "previous_position": 66,
-      "movement": 53,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 14,
-      "artist": "Gilbert O'Sullivan",
-      "title": "Get Down",
+      "artist": "FL",
+      "title": "ID",
       "plays": 1,
-      "previous_position": 60,
-      "movement": 46,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 15,
-      "artist": "GMC",
+      "artist": "FT",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -143,25 +143,25 @@
     },
     {
       "position": 16,
-      "artist": "H",
-      "title": "ID",
+      "artist": "George McCrae",
+      "title": "Rock Your Baby",
       "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
+      "previous_position": 66,
+      "movement": 50,
+      "trend": "up"
     },
     {
       "position": 17,
-      "artist": "JH",
-      "title": "ID",
+      "artist": "Gilbert O'Sullivan",
+      "title": "Get Down",
       "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
+      "previous_position": 60,
+      "movement": 43,
+      "trend": "up"
     },
     {
       "position": 18,
-      "artist": "L&L",
+      "artist": "GMC",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -170,7 +170,7 @@
     },
     {
       "position": 19,
-      "artist": "L&M",
+      "artist": "H",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -179,7 +179,7 @@
     },
     {
       "position": 20,
-      "artist": "LG",
+      "artist": "JH",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
