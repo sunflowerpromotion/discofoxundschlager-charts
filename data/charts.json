@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W50",
   "previous_week": "2026-W49",
-  "updated": "2026-12-08T20:13:13.490108+00:00",
+  "updated": "2026-12-09T04:48:29.346703+00:00",
   "charts": [
     {
       "position": 1,
@@ -17,6 +17,42 @@
     },
     {
       "position": 2,
+      "artist": "F",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 3,
+      "artist": "JH",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 4,
+      "artist": "RK",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 5,
+      "artist": "W",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 6,
       "artist": "AG",
       "title": "ID",
       "plays": 1,
@@ -25,54 +61,18 @@
       "trend": "new"
     },
     {
-      "position": 3,
+      "position": 7,
       "artist": "Al Jarreau",
       "title": "Your Song",
       "plays": 1,
       "previous_position": 62,
-      "movement": 59,
+      "movement": 55,
       "trend": "up"
     },
     {
-      "position": 4,
-      "artist": "BCR",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 5,
-      "artist": "BS",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 6,
-      "artist": "Co",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 7,
-      "artist": "CR",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
       "position": 8,
-      "artist": "David Dundas",
-      "title": "Jeans On",
+      "artist": "Am",
+      "title": "ID",
       "plays": 1,
       "previous_position": null,
       "movement": null,
@@ -80,7 +80,7 @@
     },
     {
       "position": 9,
-      "artist": "DD",
+      "artist": "AP",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -89,7 +89,7 @@
     },
     {
       "position": 10,
-      "artist": "DFL&B",
+      "artist": "BCR",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -98,7 +98,7 @@
     },
     {
       "position": 11,
-      "artist": "DT",
+      "artist": "BS",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -107,7 +107,7 @@
     },
     {
       "position": 12,
-      "artist": "EL",
+      "artist": "Co",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -116,7 +116,7 @@
     },
     {
       "position": 13,
-      "artist": "F",
+      "artist": "CR",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -125,8 +125,8 @@
     },
     {
       "position": 14,
-      "artist": "FL",
-      "title": "ID",
+      "artist": "David Dundas",
+      "title": "Jeans On",
       "plays": 1,
       "previous_position": null,
       "movement": null,
@@ -134,7 +134,7 @@
     },
     {
       "position": 15,
-      "artist": "FT",
+      "artist": "DD",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -143,25 +143,25 @@
     },
     {
       "position": 16,
-      "artist": "George McCrae",
-      "title": "Rock Your Baby",
+      "artist": "DFL&B",
+      "title": "ID",
       "plays": 1,
-      "previous_position": 66,
-      "movement": 50,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 17,
-      "artist": "Gilbert O'Sullivan",
-      "title": "Get Down",
+      "artist": "DT",
+      "title": "ID",
       "plays": 1,
-      "previous_position": 60,
-      "movement": 43,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 18,
-      "artist": "GMC",
+      "artist": "EL",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -170,7 +170,7 @@
     },
     {
       "position": 19,
-      "artist": "H",
+      "artist": "FL",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -179,7 +179,7 @@
     },
     {
       "position": 20,
-      "artist": "JH",
+      "artist": "FT",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
