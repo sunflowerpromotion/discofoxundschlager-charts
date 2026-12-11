@@ -4,19 +4,28 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W50",
   "previous_week": "2026-W49",
-  "updated": "2026-12-10T07:51:54.759908+00:00",
+  "updated": "2026-12-11T00:46:52.821037+00:00",
   "charts": [
     {
       "position": 1,
       "artist": "AB",
       "title": "ID",
-      "plays": 5,
+      "plays": 6,
       "previous_position": null,
       "movement": null,
       "trend": "new"
     },
     {
       "position": 2,
+      "artist": "F",
+      "title": "ID",
+      "plays": 3,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 3,
       "artist": "BCR",
       "title": "ID",
       "plays": 2,
@@ -25,7 +34,7 @@
       "trend": "new"
     },
     {
-      "position": 3,
+      "position": 4,
       "artist": "BS",
       "title": "ID",
       "plays": 2,
@@ -34,17 +43,8 @@
       "trend": "new"
     },
     {
-      "position": 4,
-      "artist": "F",
-      "title": "ID",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
       "position": 5,
-      "artist": "H",
+      "artist": "FL",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -53,7 +53,7 @@
     },
     {
       "position": 6,
-      "artist": "JH",
+      "artist": "H",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -62,7 +62,7 @@
     },
     {
       "position": 7,
-      "artist": "JvB",
+      "artist": "JH",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -71,7 +71,7 @@
     },
     {
       "position": 8,
-      "artist": "LH",
+      "artist": "JvB",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -80,7 +80,7 @@
     },
     {
       "position": 9,
-      "artist": "PM",
+      "artist": "L&L",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -89,7 +89,7 @@
     },
     {
       "position": 10,
-      "artist": "R",
+      "artist": "LH",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -98,7 +98,7 @@
     },
     {
       "position": 11,
-      "artist": "RB",
+      "artist": "MB",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -107,7 +107,7 @@
     },
     {
       "position": 12,
-      "artist": "RDW",
+      "artist": "MK",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -116,7 +116,7 @@
     },
     {
       "position": 13,
-      "artist": "RK",
+      "artist": "PM",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -125,7 +125,7 @@
     },
     {
       "position": 14,
-      "artist": "W",
+      "artist": "R",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -134,6 +134,42 @@
     },
     {
       "position": 15,
+      "artist": "RB",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 16,
+      "artist": "RDW",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 17,
+      "artist": "RK",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 18,
+      "artist": "W",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 19,
       "artist": "AG",
       "title": "ID",
       "plays": 1,
@@ -142,49 +178,13 @@
       "trend": "new"
     },
     {
-      "position": 16,
+      "position": 20,
       "artist": "Al Jarreau",
       "title": "Your Song",
       "plays": 1,
       "previous_position": 62,
-      "movement": 46,
+      "movement": 42,
       "trend": "up"
-    },
-    {
-      "position": 17,
-      "artist": "Am",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 18,
-      "artist": "AP",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 19,
-      "artist": "C",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 20,
-      "artist": "Co",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
     }
   ]
 }
