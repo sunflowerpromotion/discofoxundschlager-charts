@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W50",
   "previous_week": "2026-W49",
-  "updated": "2026-12-11T00:46:52.821037+00:00",
+  "updated": "2026-12-11T15:51:54.941048+00:00",
   "charts": [
     {
       "position": 1,
@@ -19,7 +19,7 @@
       "position": 2,
       "artist": "F",
       "title": "ID",
-      "plays": 3,
+      "plays": 4,
       "previous_position": null,
       "movement": null,
       "trend": "new"
@@ -170,7 +170,7 @@
     },
     {
       "position": 19,
-      "artist": "AG",
+      "artist": "A",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -179,12 +179,12 @@
     },
     {
       "position": 20,
-      "artist": "Al Jarreau",
-      "title": "Your Song",
+      "artist": "AG",
+      "title": "ID",
       "plays": 1,
-      "previous_position": 62,
-      "movement": 42,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     }
   ]
 }
