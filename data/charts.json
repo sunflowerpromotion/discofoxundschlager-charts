@@ -4,13 +4,13 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W50",
   "previous_week": "2026-W49",
-  "updated": "2026-12-12T23:35:35.866337+00:00",
+  "updated": "2026-12-13T10:15:06.946949+00:00",
   "charts": [
     {
       "position": 1,
       "artist": "AB",
       "title": "ID",
-      "plays": 7,
+      "plays": 8,
       "previous_position": null,
       "movement": null,
       "trend": "new"
@@ -80,7 +80,7 @@
     },
     {
       "position": 9,
-      "artist": "BS",
+      "artist": "B",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -89,7 +89,7 @@
     },
     {
       "position": 10,
-      "artist": "C",
+      "artist": "BS",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -98,7 +98,7 @@
     },
     {
       "position": 11,
-      "artist": "CL",
+      "artist": "C",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -107,7 +107,7 @@
     },
     {
       "position": 12,
-      "artist": "GMC",
+      "artist": "CL",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -116,7 +116,7 @@
     },
     {
       "position": 13,
-      "artist": "H",
+      "artist": "GMC",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -125,7 +125,7 @@
     },
     {
       "position": 14,
-      "artist": "JH",
+      "artist": "H",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -134,7 +134,7 @@
     },
     {
       "position": 15,
-      "artist": "JvB",
+      "artist": "JH",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -143,7 +143,7 @@
     },
     {
       "position": 16,
-      "artist": "LH",
+      "artist": "JvB",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -152,7 +152,7 @@
     },
     {
       "position": 17,
-      "artist": "PM",
+      "artist": "LH",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -161,7 +161,7 @@
     },
     {
       "position": 18,
-      "artist": "R",
+      "artist": "PM",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -170,7 +170,7 @@
     },
     {
       "position": 19,
-      "artist": "RB",
+      "artist": "R",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -179,7 +179,7 @@
     },
     {
       "position": 20,
-      "artist": "RDW",
+      "artist": "RB",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
