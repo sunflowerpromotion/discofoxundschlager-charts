@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W51",
   "previous_week": "2026-W50",
-  "updated": "2026-12-16T06:37:03.692578+00:00",
+  "updated": "2026-12-16T17:33:39.539182+00:00",
   "charts": [
     {
       "position": 1,
@@ -17,20 +17,20 @@
     },
     {
       "position": 2,
-      "artist": "B",
+      "artist": "S",
       "title": "ID",
-      "plays": 2,
-      "previous_position": 25,
-      "movement": 23,
+      "plays": 3,
+      "previous_position": 11,
+      "movement": 9,
       "trend": "up"
     },
     {
       "position": 3,
-      "artist": "S",
+      "artist": "B",
       "title": "ID",
       "plays": 2,
-      "previous_position": 11,
-      "movement": 8,
+      "previous_position": 25,
+      "movement": 22,
       "trend": "up"
     },
     {
@@ -98,24 +98,33 @@
     },
     {
       "position": 11,
+      "artist": "DM",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 12,
       "artist": "E",
       "title": "ID",
       "plays": 1,
       "previous_position": 71,
-      "movement": 60,
+      "movement": 59,
       "trend": "up"
     },
     {
-      "position": 12,
+      "position": 13,
       "artist": "F",
       "title": "ID",
       "plays": 1,
       "previous_position": 2,
-      "movement": -10,
+      "movement": -11,
       "trend": "down"
     },
     {
-      "position": 13,
+      "position": 14,
       "artist": "F&F",
       "title": "ID",
       "plays": 1,
@@ -124,17 +133,8 @@
       "trend": "new"
     },
     {
-      "position": 14,
-      "artist": "H",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": 15,
-      "movement": 1,
-      "trend": "up"
-    },
-    {
       "position": 15,
-      "artist": "JP",
+      "artist": "GZ",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -143,34 +143,25 @@
     },
     {
       "position": 16,
-      "artist": "L-M",
+      "artist": "H",
       "title": "ID",
       "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 17,
-      "artist": "LMK",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 18,
-      "artist": "MB",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": 5,
-      "movement": -13,
+      "previous_position": 15,
+      "movement": -1,
       "trend": "down"
     },
     {
-      "position": 19,
-      "artist": "PS",
+      "position": 17,
+      "artist": "J",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": 68,
+      "movement": 51,
+      "trend": "up"
+    },
+    {
+      "position": 18,
+      "artist": "JP",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -178,8 +169,17 @@
       "trend": "new"
     },
     {
+      "position": 19,
+      "artist": "K&NS",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": 49,
+      "movement": 30,
+      "trend": "up"
+    },
+    {
       "position": 20,
-      "artist": "RM",
+      "artist": "L-M",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
