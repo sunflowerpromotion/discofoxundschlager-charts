@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W51",
   "previous_week": "2026-W50",
-  "updated": "2026-12-16T17:33:39.539182+00:00",
+  "updated": "2026-12-16T23:31:56.875611+00:00",
   "charts": [
     {
       "position": 1,
@@ -35,15 +35,42 @@
     },
     {
       "position": 4,
+      "artist": "MB",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": 5,
+      "movement": 1,
+      "trend": "up"
+    },
+    {
+      "position": 5,
+      "artist": "SSt",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": 28,
+      "movement": 23,
+      "trend": "up"
+    },
+    {
+      "position": 6,
+      "artist": "TF",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": 23,
+      "movement": 17,
+      "trend": "up"
+    },
+    {
+      "position": 7,
       "artist": "AB",
       "title": "ID",
       "plays": 1,
       "previous_position": 1,
-      "movement": -3,
+      "movement": -6,
       "trend": "down"
     },
     {
-      "position": 5,
+      "position": 8,
       "artist": "BBB",
       "title": "ID",
       "plays": 1,
@@ -52,7 +79,7 @@
       "trend": "new"
     },
     {
-      "position": 6,
+      "position": 9,
       "artist": "BF",
       "title": "ID",
       "plays": 1,
@@ -61,7 +88,7 @@
       "trend": "new"
     },
     {
-      "position": 7,
+      "position": 10,
       "artist": "BM",
       "title": "ID",
       "plays": 1,
@@ -70,7 +97,7 @@
       "trend": "new"
     },
     {
-      "position": 8,
+      "position": 11,
       "artist": "BP",
       "title": "ID",
       "plays": 1,
@@ -79,25 +106,34 @@
       "trend": "new"
     },
     {
-      "position": 9,
+      "position": 12,
+      "artist": "CL",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": 24,
+      "movement": 12,
+      "trend": "up"
+    },
+    {
+      "position": 13,
       "artist": "DJB",
       "title": "ID",
       "plays": 1,
       "previous_position": 70,
-      "movement": 61,
+      "movement": 57,
       "trend": "up"
     },
     {
-      "position": 10,
+      "position": 14,
       "artist": "DJJ",
       "title": "ID",
       "plays": 1,
       "previous_position": 76,
-      "movement": 66,
+      "movement": 62,
       "trend": "up"
     },
     {
-      "position": 11,
+      "position": 15,
       "artist": "DM",
       "title": "ID",
       "plays": 1,
@@ -106,25 +142,25 @@
       "trend": "new"
     },
     {
-      "position": 12,
+      "position": 16,
       "artist": "E",
       "title": "ID",
       "plays": 1,
       "previous_position": 71,
-      "movement": 59,
+      "movement": 55,
       "trend": "up"
     },
     {
-      "position": 13,
+      "position": 17,
       "artist": "F",
       "title": "ID",
       "plays": 1,
       "previous_position": 2,
-      "movement": -11,
+      "movement": -15,
       "trend": "down"
     },
     {
-      "position": 14,
+      "position": 18,
       "artist": "F&F",
       "title": "ID",
       "plays": 1,
@@ -133,53 +169,17 @@
       "trend": "new"
     },
     {
-      "position": 15,
-      "artist": "GZ",
+      "position": 19,
+      "artist": "FL",
       "title": "ID",
       "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 16,
-      "artist": "H",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": 15,
-      "movement": -1,
+      "previous_position": 4,
+      "movement": -15,
       "trend": "down"
     },
     {
-      "position": 17,
-      "artist": "J",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": 68,
-      "movement": 51,
-      "trend": "up"
-    },
-    {
-      "position": 18,
-      "artist": "JP",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 19,
-      "artist": "K&NS",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": 49,
-      "movement": 30,
-      "trend": "up"
-    },
-    {
       "position": 20,
-      "artist": "L-M",
+      "artist": "GZ",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
