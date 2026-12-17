@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W51",
   "previous_week": "2026-W50",
-  "updated": "2026-12-17T16:45:16.109122+00:00",
+  "updated": "2026-12-17T20:49:34.521706+00:00",
   "charts": [
     {
       "position": 1,
@@ -125,61 +125,61 @@
     },
     {
       "position": 14,
-      "artist": "R",
+      "artist": "MK",
       "title": "ID",
       "plays": 2,
-      "previous_position": 13,
-      "movement": -1,
+      "previous_position": 7,
+      "movement": -7,
       "trend": "down"
     },
     {
       "position": 15,
-      "artist": "SSt",
+      "artist": "R",
       "title": "ID",
       "plays": 2,
-      "previous_position": 28,
-      "movement": 13,
-      "trend": "up"
-    },
-    {
-      "position": 16,
-      "artist": "TF",
-      "title": "ID",
-      "plays": 2,
-      "previous_position": 23,
-      "movement": 7,
-      "trend": "up"
-    },
-    {
-      "position": 17,
-      "artist": "AB",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": 1,
-      "movement": -16,
+      "previous_position": 13,
+      "movement": -2,
       "trend": "down"
     },
     {
-      "position": 18,
-      "artist": "BF",
+      "position": 16,
+      "artist": "RM",
       "title": "ID",
-      "plays": 1,
+      "plays": 2,
       "previous_position": null,
       "movement": null,
       "trend": "new"
     },
     {
-      "position": 19,
-      "artist": "BG",
+      "position": 17,
+      "artist": "SSt",
       "title": "ID",
-      "plays": 1,
-      "previous_position": 78,
-      "movement": 59,
+      "plays": 2,
+      "previous_position": 28,
+      "movement": 11,
       "trend": "up"
     },
     {
+      "position": 18,
+      "artist": "TF",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": 23,
+      "movement": 5,
+      "trend": "up"
+    },
+    {
+      "position": 19,
+      "artist": "AB",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": 1,
+      "movement": -18,
+      "trend": "down"
+    },
+    {
       "position": 20,
-      "artist": "BM",
+      "artist": "BF",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
