@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W51",
   "previous_week": "2026-W50",
-  "updated": "2026-12-18T16:30:10.801420+00:00",
+  "updated": "2026-12-18T20:44:50.972328+00:00",
   "charts": [
     {
       "position": 1,
@@ -161,16 +161,7 @@
     },
     {
       "position": 18,
-      "artist": "J",
-      "title": "ID",
-      "plays": 2,
-      "previous_position": 68,
-      "movement": 50,
-      "trend": "up"
-    },
-    {
-      "position": 19,
-      "artist": "JP",
+      "artist": "FU",
       "title": "ID",
       "plays": 2,
       "previous_position": null,
@@ -178,13 +169,22 @@
       "trend": "new"
     },
     {
-      "position": 20,
-      "artist": "KBC",
+      "position": 19,
+      "artist": "J",
       "title": "ID",
       "plays": 2,
-      "previous_position": 82,
-      "movement": 62,
+      "previous_position": 68,
+      "movement": 49,
       "trend": "up"
+    },
+    {
+      "position": 20,
+      "artist": "JP",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     }
   ]
 }
