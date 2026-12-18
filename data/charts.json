@@ -4,25 +4,25 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W51",
   "previous_week": "2026-W50",
-  "updated": "2026-12-17T23:57:31.116339+00:00",
+  "updated": "2026-12-18T04:29:05.235776+00:00",
   "charts": [
     {
       "position": 1,
-      "artist": "A",
+      "artist": "F",
       "title": "ID",
-      "plays": 5,
-      "previous_position": 8,
-      "movement": 7,
+      "plays": 6,
+      "previous_position": 2,
+      "movement": 1,
       "trend": "up"
     },
     {
       "position": 2,
-      "artist": "F",
+      "artist": "A",
       "title": "ID",
       "plays": 5,
-      "previous_position": 2,
-      "movement": 0,
-      "trend": "same"
+      "previous_position": 8,
+      "movement": 6,
+      "trend": "up"
     },
     {
       "position": 3,
@@ -152,6 +152,15 @@
     },
     {
       "position": 17,
+      "artist": "LH",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": 21,
+      "movement": 4,
+      "trend": "up"
+    },
+    {
+      "position": 18,
       "artist": "LMK",
       "title": "ID",
       "plays": 2,
@@ -160,31 +169,22 @@
       "trend": "new"
     },
     {
-      "position": 18,
+      "position": 19,
       "artist": "MV",
       "title": "ID",
       "plays": 2,
       "previous_position": 27,
-      "movement": 9,
+      "movement": 8,
       "trend": "up"
     },
     {
-      "position": 19,
+      "position": 20,
       "artist": "R",
       "title": "ID",
       "plays": 2,
       "previous_position": 13,
-      "movement": -6,
+      "movement": -7,
       "trend": "down"
-    },
-    {
-      "position": 20,
-      "artist": "RM",
-      "title": "ID",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
     }
   ]
 }
