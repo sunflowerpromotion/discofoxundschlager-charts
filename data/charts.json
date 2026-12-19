@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W51",
   "previous_week": "2026-W50",
-  "updated": "2026-12-19T03:47:50.584933+00:00",
+  "updated": "2026-12-19T09:40:28.048670+00:00",
   "charts": [
     {
       "position": 1,
@@ -26,29 +26,29 @@
     },
     {
       "position": 3,
+      "artist": "S",
+      "title": "ID",
+      "plays": 6,
+      "previous_position": 11,
+      "movement": 8,
+      "trend": "up"
+    },
+    {
+      "position": 4,
       "artist": "AB",
       "title": "ID",
       "plays": 5,
       "previous_position": 1,
-      "movement": -2,
+      "movement": -3,
       "trend": "down"
     },
     {
-      "position": 4,
+      "position": 5,
       "artist": "MK",
       "title": "ID",
       "plays": 5,
       "previous_position": 7,
-      "movement": 3,
-      "trend": "up"
-    },
-    {
-      "position": 5,
-      "artist": "S",
-      "title": "ID",
-      "plays": 5,
-      "previous_position": 11,
-      "movement": 6,
+      "movement": 2,
       "trend": "up"
     },
     {
@@ -143,47 +143,47 @@
     },
     {
       "position": 16,
+      "artist": "RM",
+      "title": "ID",
+      "plays": 3,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 17,
       "artist": "SSt",
       "title": "ID",
       "plays": 3,
       "previous_position": 28,
-      "movement": 12,
-      "trend": "up"
-    },
-    {
-      "position": 17,
-      "artist": "Am",
-      "title": "ID",
-      "plays": 2,
-      "previous_position": 57,
-      "movement": 40,
+      "movement": 11,
       "trend": "up"
     },
     {
       "position": 18,
-      "artist": "BG",
+      "artist": "Am",
       "title": "ID",
       "plays": 2,
-      "previous_position": 78,
-      "movement": 60,
+      "previous_position": 57,
+      "movement": 39,
       "trend": "up"
     },
     {
       "position": 19,
-      "artist": "CC",
+      "artist": "BG",
       "title": "ID",
       "plays": 2,
-      "previous_position": 81,
-      "movement": 62,
+      "previous_position": 78,
+      "movement": 59,
       "trend": "up"
     },
     {
       "position": 20,
-      "artist": "CL",
+      "artist": "CC",
       "title": "ID",
       "plays": 2,
-      "previous_position": 24,
-      "movement": 4,
+      "previous_position": 81,
+      "movement": 61,
       "trend": "up"
     }
   ]
