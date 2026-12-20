@@ -2,188 +2,62 @@
   "station": "discofoxundschlager",
   "station_url": "https://laut.fm/discofoxundschlager",
   "title": "Discofox & Schlager Charts",
-  "week": "2026-W51",
-  "previous_week": "2026-W50",
-  "updated": "2026-12-20T20:01:47.520569+00:00",
+  "week": "2026-W52",
+  "previous_week": "2026-W51",
+  "updated": "2026-12-20T23:21:32.899718+00:00",
   "charts": [
     {
       "position": 1,
-      "artist": "F",
+      "artist": "E",
       "title": "ID",
-      "plays": 11,
-      "previous_position": 2,
-      "movement": 1,
+      "plays": 1,
+      "previous_position": 28,
+      "movement": 27,
       "trend": "up"
     },
     {
       "position": 2,
-      "artist": "A",
+      "artist": "F",
       "title": "ID",
-      "plays": 7,
-      "previous_position": 8,
-      "movement": 6,
-      "trend": "up"
+      "plays": 1,
+      "previous_position": 1,
+      "movement": -1,
+      "trend": "down"
     },
     {
       "position": 3,
-      "artist": "S",
+      "artist": "FU",
       "title": "ID",
-      "plays": 7,
-      "previous_position": 11,
-      "movement": 8,
+      "plays": 1,
+      "previous_position": 43,
+      "movement": 40,
       "trend": "up"
     },
     {
       "position": 4,
-      "artist": "AB",
+      "artist": "MM",
       "title": "ID",
-      "plays": 6,
-      "previous_position": 1,
-      "movement": -3,
-      "trend": "down"
+      "plays": 1,
+      "previous_position": 30,
+      "movement": 26,
+      "trend": "up"
     },
     {
       "position": 5,
-      "artist": "MK",
+      "artist": "RM",
       "title": "ID",
-      "plays": 5,
-      "previous_position": 7,
-      "movement": 2,
+      "plays": 1,
+      "previous_position": 8,
+      "movement": 3,
       "trend": "up"
     },
     {
       "position": 6,
-      "artist": "B",
+      "artist": "SH",
       "title": "ID",
-      "plays": 4,
-      "previous_position": 25,
-      "movement": 19,
-      "trend": "up"
-    },
-    {
-      "position": 7,
-      "artist": "BBB",
-      "title": "ID",
-      "plays": 4,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 8,
-      "artist": "CC",
-      "title": "ID",
-      "plays": 4,
-      "previous_position": 81,
-      "movement": 73,
-      "trend": "up"
-    },
-    {
-      "position": 9,
-      "artist": "R",
-      "title": "ID",
-      "plays": 4,
-      "previous_position": 13,
-      "movement": 4,
-      "trend": "up"
-    },
-    {
-      "position": 10,
-      "artist": "RM",
-      "title": "ID",
-      "plays": 4,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 11,
-      "artist": "W",
-      "title": "ID",
-      "plays": 4,
-      "previous_position": 9,
-      "movement": -2,
-      "trend": "down"
-    },
-    {
-      "position": 12,
-      "artist": "BP",
-      "title": "ID",
-      "plays": 3,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 13,
-      "artist": "DJJ",
-      "title": "ID",
-      "plays": 3,
-      "previous_position": 76,
-      "movement": 63,
-      "trend": "up"
-    },
-    {
-      "position": 14,
-      "artist": "FL",
-      "title": "ID",
-      "plays": 3,
-      "previous_position": 4,
-      "movement": -10,
-      "trend": "down"
-    },
-    {
-      "position": 15,
-      "artist": "H",
-      "title": "ID",
-      "plays": 3,
-      "previous_position": 15,
-      "movement": 0,
-      "trend": "same"
-    },
-    {
-      "position": 16,
-      "artist": "J",
-      "title": "ID",
-      "plays": 3,
-      "previous_position": 68,
-      "movement": 52,
-      "trend": "up"
-    },
-    {
-      "position": 17,
-      "artist": "LMK",
-      "title": "ID",
-      "plays": 3,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 18,
-      "artist": "MB",
-      "title": "ID",
-      "plays": 3,
-      "previous_position": 5,
-      "movement": -13,
-      "trend": "down"
-    },
-    {
-      "position": 19,
-      "artist": "MdV&LH",
-      "title": "ID",
-      "plays": 3,
-      "previous_position": 79,
-      "movement": 60,
-      "trend": "up"
-    },
-    {
-      "position": 20,
-      "artist": "MV",
-      "title": "ID",
-      "plays": 3,
-      "previous_position": 27,
-      "movement": 7,
+      "plays": 1,
+      "previous_position": 42,
+      "movement": 36,
       "trend": "up"
     }
   ]
