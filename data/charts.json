@@ -4,13 +4,13 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W51",
   "previous_week": "2026-W50",
-  "updated": "2026-12-19T22:03:02.167535+00:00",
+  "updated": "2026-12-20T00:48:34.081370+00:00",
   "charts": [
     {
       "position": 1,
       "artist": "F",
       "title": "ID",
-      "plays": 9,
+      "plays": 10,
       "previous_position": 2,
       "movement": 1,
       "trend": "up"
@@ -28,7 +28,7 @@
       "position": 3,
       "artist": "S",
       "title": "ID",
-      "plays": 6,
+      "plays": 7,
       "previous_position": 11,
       "movement": 8,
       "trend": "up"
