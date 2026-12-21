@@ -4,10 +4,19 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W52",
   "previous_week": "2026-W51",
-  "updated": "2026-12-21T02:23:13.309450+00:00",
+  "updated": "2026-12-21T09:18:23.254500+00:00",
   "charts": [
     {
       "position": 1,
+      "artist": "RM",
+      "title": "ID",
+      "plays": 2,
+      "previous_position": 8,
+      "movement": 7,
+      "trend": "up"
+    },
+    {
+      "position": 2,
       "artist": "AG",
       "title": "ID",
       "plays": 1,
@@ -16,26 +25,17 @@
       "trend": "new"
     },
     {
-      "position": 2,
-      "artist": "BlondeSchatten",
-      "title": "Das Vergess Ich Nie",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
       "position": 3,
-      "artist": "BS",
+      "artist": "AJ",
       "title": "ID",
       "plays": 1,
-      "previous_position": 76,
-      "movement": 73,
+      "previous_position": 119,
+      "movement": 116,
       "trend": "up"
     },
     {
       "position": 4,
-      "artist": "C&M",
+      "artist": "BB",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -44,8 +44,8 @@
     },
     {
       "position": 5,
-      "artist": "DHA",
-      "title": "ID",
+      "artist": "BlondeSchatten",
+      "title": "Das Vergess Ich Nie",
       "plays": 1,
       "previous_position": null,
       "movement": null,
@@ -53,16 +53,16 @@
     },
     {
       "position": 6,
-      "artist": "E",
+      "artist": "BS",
       "title": "ID",
       "plays": 1,
-      "previous_position": 28,
-      "movement": 22,
+      "previous_position": 76,
+      "movement": 70,
       "trend": "up"
     },
     {
       "position": 7,
-      "artist": "EG",
+      "artist": "C&M",
       "title": "ID",
       "plays": 1,
       "previous_position": null,
@@ -71,42 +71,78 @@
     },
     {
       "position": 8,
-      "artist": "F",
+      "artist": "DD",
       "title": "ID",
       "plays": 1,
-      "previous_position": 1,
-      "movement": -7,
-      "trend": "down"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 9,
-      "artist": "FU",
+      "artist": "DHA",
       "title": "ID",
       "plays": 1,
-      "previous_position": 43,
-      "movement": 34,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 10,
-      "artist": "GB",
+      "artist": "E",
       "title": "ID",
       "plays": 1,
-      "previous_position": 81,
-      "movement": 71,
+      "previous_position": 28,
+      "movement": 18,
       "trend": "up"
     },
     {
       "position": 11,
+      "artist": "EG",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 12,
+      "artist": "F",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": 1,
+      "movement": -11,
+      "trend": "down"
+    },
+    {
+      "position": 13,
+      "artist": "FU",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": 43,
+      "movement": 30,
+      "trend": "up"
+    },
+    {
+      "position": 14,
+      "artist": "GB",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": 81,
+      "movement": 67,
+      "trend": "up"
+    },
+    {
+      "position": 15,
       "artist": "GR",
       "title": "ID",
       "plays": 1,
       "previous_position": 80,
-      "movement": 69,
+      "movement": 65,
       "trend": "up"
     },
     {
-      "position": 12,
+      "position": 16,
       "artist": "Jasa",
       "title": "Lichtermeer",
       "plays": 1,
@@ -115,31 +151,40 @@
       "trend": "new"
     },
     {
-      "position": 13,
+      "position": 17,
       "artist": "MM",
       "title": "ID",
       "plays": 1,
       "previous_position": 30,
-      "movement": 17,
+      "movement": 13,
       "trend": "up"
     },
     {
-      "position": 14,
-      "artist": "RM",
+      "position": 18,
+      "artist": "SC",
       "title": "ID",
       "plays": 1,
-      "previous_position": 8,
-      "movement": -6,
-      "trend": "down"
+      "previous_position": 40,
+      "movement": 22,
+      "trend": "up"
     },
     {
-      "position": 15,
+      "position": 19,
       "artist": "SH",
       "title": "ID",
       "plays": 1,
       "previous_position": 42,
-      "movement": 27,
+      "movement": 23,
       "trend": "up"
+    },
+    {
+      "position": 20,
+      "artist": "T. Rex",
+      "title": "Hot Love",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     }
   ]
 }
