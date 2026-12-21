@@ -4,60 +4,141 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W52",
   "previous_week": "2026-W51",
-  "updated": "2026-12-20T23:21:32.899718+00:00",
+  "updated": "2026-12-21T02:23:13.309450+00:00",
   "charts": [
     {
       "position": 1,
-      "artist": "E",
+      "artist": "AG",
       "title": "ID",
       "plays": 1,
-      "previous_position": 28,
-      "movement": 27,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 2,
-      "artist": "F",
-      "title": "ID",
+      "artist": "BlondeSchatten",
+      "title": "Das Vergess Ich Nie",
       "plays": 1,
-      "previous_position": 1,
-      "movement": -1,
-      "trend": "down"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 3,
-      "artist": "FU",
+      "artist": "BS",
       "title": "ID",
       "plays": 1,
-      "previous_position": 43,
-      "movement": 40,
+      "previous_position": 76,
+      "movement": 73,
       "trend": "up"
     },
     {
       "position": 4,
+      "artist": "C&M",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 5,
+      "artist": "DHA",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 6,
+      "artist": "E",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": 28,
+      "movement": 22,
+      "trend": "up"
+    },
+    {
+      "position": 7,
+      "artist": "EG",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 8,
+      "artist": "F",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": 1,
+      "movement": -7,
+      "trend": "down"
+    },
+    {
+      "position": 9,
+      "artist": "FU",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": 43,
+      "movement": 34,
+      "trend": "up"
+    },
+    {
+      "position": 10,
+      "artist": "GB",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": 81,
+      "movement": 71,
+      "trend": "up"
+    },
+    {
+      "position": 11,
+      "artist": "GR",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": 80,
+      "movement": 69,
+      "trend": "up"
+    },
+    {
+      "position": 12,
+      "artist": "Jasa",
+      "title": "Lichtermeer",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 13,
       "artist": "MM",
       "title": "ID",
       "plays": 1,
       "previous_position": 30,
-      "movement": 26,
+      "movement": 17,
       "trend": "up"
     },
     {
-      "position": 5,
+      "position": 14,
       "artist": "RM",
       "title": "ID",
       "plays": 1,
       "previous_position": 8,
-      "movement": 3,
-      "trend": "up"
+      "movement": -6,
+      "trend": "down"
     },
     {
-      "position": 6,
+      "position": 15,
       "artist": "SH",
       "title": "ID",
       "plays": 1,
       "previous_position": 42,
-      "movement": 36,
+      "movement": 27,
       "trend": "up"
     }
   ]
