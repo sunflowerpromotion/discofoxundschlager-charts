@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W52",
   "previous_week": "2026-W51",
-  "updated": "2026-12-22T01:28:42.092715+00:00",
+  "updated": "2026-12-22T07:51:19.282829+00:00",
   "charts": [
     {
       "position": 1,
@@ -17,6 +17,15 @@
     },
     {
       "position": 2,
+      "artist": "Ace Of Base",
+      "title": "All That She Wants",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 3,
       "artist": "AG",
       "title": "ID",
       "plays": 1,
@@ -25,7 +34,7 @@
       "trend": "new"
     },
     {
-      "position": 3,
+      "position": 4,
       "artist": "Agatha Singer",
       "title": "König & Königin",
       "plays": 1,
@@ -34,16 +43,16 @@
       "trend": "new"
     },
     {
-      "position": 4,
+      "position": 5,
       "artist": "AJ",
       "title": "ID",
       "plays": 1,
       "previous_position": 119,
-      "movement": 115,
+      "movement": 114,
       "trend": "up"
     },
     {
-      "position": 5,
+      "position": 6,
       "artist": "BB",
       "title": "ID",
       "plays": 1,
@@ -52,7 +61,16 @@
       "trend": "new"
     },
     {
-      "position": 6,
+      "position": 7,
+      "artist": "Belinda Carlisle",
+      "title": "La Luna",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 8,
       "artist": "BlondeSchatten",
       "title": "Das Vergess Ich Nie",
       "plays": 1,
@@ -61,16 +79,34 @@
       "trend": "new"
     },
     {
-      "position": 7,
+      "position": 9,
+      "artist": "Blondie",
+      "title": "Atomic",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 10,
+      "artist": "Boney M.",
+      "title": "Going Back West",
+      "plays": 1,
+      "previous_position": 131,
+      "movement": 121,
+      "trend": "up"
+    },
+    {
+      "position": 11,
       "artist": "BS",
       "title": "ID",
       "plays": 1,
       "previous_position": 76,
-      "movement": 69,
+      "movement": 65,
       "trend": "up"
     },
     {
-      "position": 8,
+      "position": 12,
       "artist": "C&M",
       "title": "ID",
       "plays": 1,
@@ -79,7 +115,7 @@
       "trend": "new"
     },
     {
-      "position": 9,
+      "position": 13,
       "artist": "Charly Brunner & Swing Orchester Mondschein",
       "title": "Die Sache Mit Dem Sex",
       "plays": 1,
@@ -88,7 +124,7 @@
       "trend": "new"
     },
     {
-      "position": 10,
+      "position": 14,
       "artist": "Dan Daniell",
       "title": "Zirkus",
       "plays": 1,
@@ -97,7 +133,7 @@
       "trend": "new"
     },
     {
-      "position": 11,
+      "position": 15,
       "artist": "DD",
       "title": "ID",
       "plays": 1,
@@ -106,7 +142,7 @@
       "trend": "new"
     },
     {
-      "position": 12,
+      "position": 16,
       "artist": "DHA",
       "title": "ID",
       "plays": 1,
@@ -115,7 +151,7 @@
       "trend": "new"
     },
     {
-      "position": 13,
+      "position": 17,
       "artist": "Diana Amft & Markus Luca",
       "title": "Mensch Ärgere Dich Nicht",
       "plays": 1,
@@ -124,45 +160,9 @@
       "trend": "new"
     },
     {
-      "position": 14,
-      "artist": "E",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": 28,
-      "movement": 14,
-      "trend": "up"
-    },
-    {
-      "position": 15,
-      "artist": "EG",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 16,
-      "artist": "F",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": 1,
-      "movement": -15,
-      "trend": "down"
-    },
-    {
-      "position": 17,
-      "artist": "Feelissa",
-      "title": "Die Maske Fällt",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
       "position": 18,
-      "artist": "Frank Lars",
-      "title": "Wenn Du Diesen Brief Liest (Die Antwort)",
+      "artist": "DJ Bobo",
+      "title": "Love Is All Around",
       "plays": 1,
       "previous_position": null,
       "movement": null,
@@ -170,21 +170,21 @@
     },
     {
       "position": 19,
-      "artist": "Frank Seiffert",
-      "title": "Irgendwann",
+      "artist": "E",
+      "title": "ID",
+      "plays": 1,
+      "previous_position": 28,
+      "movement": 9,
+      "trend": "up"
+    },
+    {
+      "position": 20,
+      "artist": "EG",
+      "title": "ID",
       "plays": 1,
       "previous_position": null,
       "movement": null,
       "trend": "new"
-    },
-    {
-      "position": 20,
-      "artist": "FU",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": 43,
-      "movement": 23,
-      "trend": "up"
     }
   ]
 }
