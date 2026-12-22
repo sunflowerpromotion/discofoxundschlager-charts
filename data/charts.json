@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W52",
   "previous_week": "2026-W51",
-  "updated": "2026-12-21T19:13:23.130996+00:00",
+  "updated": "2026-12-22T01:28:42.092715+00:00",
   "charts": [
     {
       "position": 1,
@@ -80,6 +80,24 @@
     },
     {
       "position": 9,
+      "artist": "Charly Brunner & Swing Orchester Mondschein",
+      "title": "Die Sache Mit Dem Sex",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 10,
+      "artist": "Dan Daniell",
+      "title": "Zirkus",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 11,
       "artist": "DD",
       "title": "ID",
       "plays": 1,
@@ -88,7 +106,7 @@
       "trend": "new"
     },
     {
-      "position": 10,
+      "position": 12,
       "artist": "DHA",
       "title": "ID",
       "plays": 1,
@@ -97,16 +115,25 @@
       "trend": "new"
     },
     {
-      "position": 11,
+      "position": 13,
+      "artist": "Diana Amft & Markus Luca",
+      "title": "Mensch Ärgere Dich Nicht",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 14,
       "artist": "E",
       "title": "ID",
       "plays": 1,
       "previous_position": 28,
-      "movement": 17,
+      "movement": 14,
       "trend": "up"
     },
     {
-      "position": 12,
+      "position": 15,
       "artist": "EG",
       "title": "ID",
       "plays": 1,
@@ -115,16 +142,16 @@
       "trend": "new"
     },
     {
-      "position": 13,
+      "position": 16,
       "artist": "F",
       "title": "ID",
       "plays": 1,
       "previous_position": 1,
-      "movement": -12,
+      "movement": -15,
       "trend": "down"
     },
     {
-      "position": 14,
+      "position": 17,
       "artist": "Feelissa",
       "title": "Die Maske Fällt",
       "plays": 1,
@@ -133,7 +160,16 @@
       "trend": "new"
     },
     {
-      "position": 15,
+      "position": 18,
+      "artist": "Frank Lars",
+      "title": "Wenn Du Diesen Brief Liest (Die Antwort)",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 19,
       "artist": "Frank Seiffert",
       "title": "Irgendwann",
       "plays": 1,
@@ -142,49 +178,13 @@
       "trend": "new"
     },
     {
-      "position": 16,
+      "position": 20,
       "artist": "FU",
       "title": "ID",
       "plays": 1,
       "previous_position": 43,
-      "movement": 27,
+      "movement": 23,
       "trend": "up"
-    },
-    {
-      "position": 17,
-      "artist": "GB",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": 81,
-      "movement": 64,
-      "trend": "up"
-    },
-    {
-      "position": 18,
-      "artist": "Gert Emig",
-      "title": "Zu Viel Passiert",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 19,
-      "artist": "GR",
-      "title": "ID",
-      "plays": 1,
-      "previous_position": 80,
-      "movement": 61,
-      "trend": "up"
-    },
-    {
-      "position": 20,
-      "artist": "Jasa",
-      "title": "Lichtermeer",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
     }
   ]
 }
