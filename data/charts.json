@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W52",
   "previous_week": "2026-W51",
-  "updated": "2026-12-23T14:27:02.586378+00:00",
+  "updated": "2026-12-23T20:05:31.660130+00:00",
   "charts": [
     {
       "position": 1,
@@ -26,15 +26,24 @@
     },
     {
       "position": 3,
+      "artist": "Liane & Reiner Kirsten",
+      "title": "Weihnachtsmedley",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 4,
       "artist": "RM",
       "title": "ID",
       "plays": 2,
       "previous_position": 8,
-      "movement": 5,
+      "movement": 4,
       "trend": "up"
     },
     {
-      "position": 4,
+      "position": 5,
       "artist": "S'Express",
       "title": "Theme From S'Express",
       "plays": 2,
@@ -43,7 +52,7 @@
       "trend": "new"
     },
     {
-      "position": 5,
+      "position": 6,
       "artist": "AG",
       "title": "ID",
       "plays": 1,
@@ -52,7 +61,7 @@
       "trend": "new"
     },
     {
-      "position": 6,
+      "position": 7,
       "artist": "Agatha Singer",
       "title": "König & Königin",
       "plays": 1,
@@ -61,16 +70,34 @@
       "trend": "new"
     },
     {
-      "position": 7,
+      "position": 8,
       "artist": "AJ",
       "title": "ID",
       "plays": 1,
       "previous_position": 119,
-      "movement": 112,
+      "movement": 111,
       "trend": "up"
     },
     {
-      "position": 8,
+      "position": 9,
+      "artist": "Anja Nova",
+      "title": "Mr. Right",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 10,
+      "artist": "Anuschka Miccoli",
+      "title": "Du Bist Da",
+      "plays": 1,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 11,
       "artist": "BB",
       "title": "ID",
       "plays": 1,
@@ -79,7 +106,7 @@
       "trend": "new"
     },
     {
-      "position": 9,
+      "position": 12,
       "artist": "Beatrice Egli",
       "title": "Kleiner Stern",
       "plays": 1,
@@ -88,7 +115,7 @@
       "trend": "new"
     },
     {
-      "position": 10,
+      "position": 13,
       "artist": "Billy Ocean",
       "title": "Lover Boy",
       "plays": 1,
@@ -97,7 +124,7 @@
       "trend": "new"
     },
     {
-      "position": 11,
+      "position": 14,
       "artist": "BlondeSchatten",
       "title": "Das Vergess Ich Nie",
       "plays": 1,
@@ -106,7 +133,7 @@
       "trend": "new"
     },
     {
-      "position": 12,
+      "position": 15,
       "artist": "Blondie",
       "title": "Atomic",
       "plays": 1,
@@ -115,7 +142,7 @@
       "trend": "new"
     },
     {
-      "position": 13,
+      "position": 16,
       "artist": "Bob Seger",
       "title": "Still The Same",
       "plays": 1,
@@ -124,7 +151,7 @@
       "trend": "new"
     },
     {
-      "position": 14,
+      "position": 17,
       "artist": "Bomb The Bass",
       "title": "Beat Dis",
       "plays": 1,
@@ -133,54 +160,27 @@
       "trend": "new"
     },
     {
-      "position": 15,
+      "position": 18,
       "artist": "Boney M.",
       "title": "Going Back West",
       "plays": 1,
       "previous_position": 131,
-      "movement": 116,
+      "movement": 113,
       "trend": "up"
     },
     {
-      "position": 16,
+      "position": 19,
       "artist": "BS",
       "title": "ID",
       "plays": 1,
       "previous_position": 76,
-      "movement": 60,
+      "movement": 57,
       "trend": "up"
     },
     {
-      "position": 17,
+      "position": 20,
       "artist": "C&M",
       "title": "ID",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 18,
-      "artist": "Charly Brunner & Swing Orchester Mondschein",
-      "title": "Die Sache Mit Dem Sex",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 19,
-      "artist": "Chic",
-      "title": "Le Freak",
-      "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 20,
-      "artist": "Clout",
-      "title": "Substitute",
       "plays": 1,
       "previous_position": null,
       "movement": null,
