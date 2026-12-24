@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W52",
   "previous_week": "2026-W51",
-  "updated": "2026-12-24T13:42:09.137672+00:00",
+  "updated": "2026-12-24T19:40:35.189016+00:00",
   "charts": [
     {
       "position": 1,
@@ -17,6 +17,15 @@
     },
     {
       "position": 2,
+      "artist": "Agatha Singer",
+      "title": "König & Königin",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 3,
       "artist": "Belinda Carlisle",
       "title": "La Luna",
       "plays": 2,
@@ -25,7 +34,7 @@
       "trend": "new"
     },
     {
-      "position": 3,
+      "position": 4,
       "artist": "Billy Ocean",
       "title": "Lover Boy",
       "plays": 2,
@@ -34,7 +43,7 @@
       "trend": "new"
     },
     {
-      "position": 4,
+      "position": 5,
       "artist": "Blondie",
       "title": "Atomic",
       "plays": 2,
@@ -43,7 +52,7 @@
       "trend": "new"
     },
     {
-      "position": 5,
+      "position": 6,
       "artist": "Chic",
       "title": "Le Freak",
       "plays": 2,
@@ -52,7 +61,16 @@
       "trend": "new"
     },
     {
-      "position": 6,
+      "position": 7,
+      "artist": "Denise Blum",
+      "title": "Jung, Wild & Frei",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 8,
       "artist": "Diana Amft & Markus Luca",
       "title": "Mensch Ärgere Dich Nicht",
       "plays": 2,
@@ -61,7 +79,7 @@
       "trend": "new"
     },
     {
-      "position": 7,
+      "position": 9,
       "artist": "Edison Lighthouse",
       "title": "Love Grows Where Rosemary Goes",
       "plays": 2,
@@ -70,7 +88,7 @@
       "trend": "new"
     },
     {
-      "position": 8,
+      "position": 10,
       "artist": "Eruption",
       "title": "I Can't Stand The Rain",
       "plays": 2,
@@ -79,7 +97,7 @@
       "trend": "new"
     },
     {
-      "position": 9,
+      "position": 11,
       "artist": "Facts & Fiction",
       "title": "Give Me The Night",
       "plays": 2,
@@ -88,16 +106,25 @@
       "trend": "new"
     },
     {
-      "position": 10,
+      "position": 12,
+      "artist": "Feelissa",
+      "title": "Die Maske Fällt",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 13,
       "artist": "GR",
       "title": "ID",
       "plays": 2,
       "previous_position": 80,
-      "movement": 70,
+      "movement": 67,
       "trend": "up"
     },
     {
-      "position": 11,
+      "position": 14,
       "artist": "Hot Chocolate",
       "title": "You Sexy Thing",
       "plays": 2,
@@ -106,16 +133,16 @@
       "trend": "new"
     },
     {
-      "position": 12,
+      "position": 15,
       "artist": "Laura Branigan",
       "title": "Self Control",
       "plays": 2,
       "previous_position": 125,
-      "movement": 113,
+      "movement": 110,
       "trend": "up"
     },
     {
-      "position": 13,
+      "position": 16,
       "artist": "Liane & Reiner Kirsten",
       "title": "Weihnachtsmedley",
       "plays": 2,
@@ -124,67 +151,40 @@
       "trend": "new"
     },
     {
-      "position": 14,
+      "position": 17,
+      "artist": "Manfred Fartek",
+      "title": "Bevor's Zu Spät Ist",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 18,
       "artist": "Maria Da Vinci",
       "title": "Solo Tu",
       "plays": 2,
       "previous_position": 135,
-      "movement": 121,
+      "movement": 117,
       "trend": "up"
-    },
-    {
-      "position": 15,
-      "artist": "Nicole Conring",
-      "title": "Wenn Worte Fehlen",
-      "plays": 2,
-      "previous_position": 134,
-      "movement": 119,
-      "trend": "up"
-    },
-    {
-      "position": 16,
-      "artist": "Ralph Bogard",
-      "title": "Zeit Die Nie Vergeht",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 17,
-      "artist": "RM",
-      "title": "ID",
-      "plays": 2,
-      "previous_position": 8,
-      "movement": -9,
-      "trend": "down"
-    },
-    {
-      "position": 18,
-      "artist": "S'Express",
-      "title": "Theme From S'Express",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
     },
     {
       "position": 19,
-      "artist": "Sonia Liebing & Bernhard Brink",
-      "title": "Du Kannst Es Immer Noch",
+      "artist": "Mirko Peters",
+      "title": "Zeig Mir Ein Wunder",
       "plays": 2,
-      "previous_position": 100,
-      "movement": 81,
+      "previous_position": 101,
+      "movement": 82,
       "trend": "up"
     },
     {
       "position": 20,
-      "artist": "Tears For Fears",
-      "title": "Shout",
+      "artist": "Nancy Damm",
+      "title": "Endlich Hab Ich Mich Gefunden",
       "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
+      "previous_position": 138,
+      "movement": 118,
+      "trend": "up"
     }
   ]
 }
