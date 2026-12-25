@@ -4,10 +4,37 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W52",
   "previous_week": "2026-W51",
-  "updated": "2026-12-25T17:30:14.926828+00:00",
+  "updated": "2026-12-25T22:07:37.300412+00:00",
   "charts": [
     {
       "position": 1,
+      "artist": "Edison Lighthouse",
+      "title": "Love Grows Where Rosemary Goes",
+      "plays": 3,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 2,
+      "artist": "Eruption",
+      "title": "I Can't Stand The Rain",
+      "plays": 3,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 3,
+      "artist": "Hot Chocolate",
+      "title": "You Sexy Thing",
+      "plays": 3,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 4,
       "artist": "Ace Of Base",
       "title": "All That She Wants",
       "plays": 2,
@@ -16,7 +43,7 @@
       "trend": "new"
     },
     {
-      "position": 2,
+      "position": 5,
       "artist": "Agatha Singer",
       "title": "König & Königin",
       "plays": 2,
@@ -25,7 +52,16 @@
       "trend": "new"
     },
     {
-      "position": 3,
+      "position": 6,
+      "artist": "Alicia Bridges",
+      "title": "I Love The Nightlife",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 7,
       "artist": "Belinda Carlisle",
       "title": "La Luna",
       "plays": 2,
@@ -34,7 +70,7 @@
       "trend": "new"
     },
     {
-      "position": 4,
+      "position": 8,
       "artist": "Billy Ocean",
       "title": "Lover Boy",
       "plays": 2,
@@ -43,7 +79,7 @@
       "trend": "new"
     },
     {
-      "position": 5,
+      "position": 9,
       "artist": "Blondie",
       "title": "Atomic",
       "plays": 2,
@@ -52,7 +88,16 @@
       "trend": "new"
     },
     {
-      "position": 6,
+      "position": 10,
+      "artist": "Boney M.",
+      "title": "Daddy Cool",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 11,
       "artist": "Chic",
       "title": "Le Freak",
       "plays": 2,
@@ -61,7 +106,7 @@
       "trend": "new"
     },
     {
-      "position": 7,
+      "position": 12,
       "artist": "Denise Blum",
       "title": "Jung, Wild & Frei",
       "plays": 2,
@@ -70,7 +115,7 @@
       "trend": "new"
     },
     {
-      "position": 8,
+      "position": 13,
       "artist": "Diana Amft & Markus Luca",
       "title": "Mensch Ärgere Dich Nicht",
       "plays": 2,
@@ -79,16 +124,16 @@
       "trend": "new"
     },
     {
-      "position": 9,
-      "artist": "Edison Lighthouse",
-      "title": "Love Grows Where Rosemary Goes",
+      "position": 14,
+      "artist": "Earth, Wind & Fire",
+      "title": "Fantasy",
       "plays": 2,
       "previous_position": null,
       "movement": null,
       "trend": "new"
     },
     {
-      "position": 10,
+      "position": 15,
       "artist": "Elke",
       "title": "Weihnachten Zu Haus",
       "plays": 2,
@@ -97,16 +142,7 @@
       "trend": "new"
     },
     {
-      "position": 11,
-      "artist": "Eruption",
-      "title": "I Can't Stand The Rain",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 12,
+      "position": 16,
       "artist": "Facts & Fiction",
       "title": "Give Me The Night",
       "plays": 2,
@@ -115,16 +151,16 @@
       "trend": "new"
     },
     {
-      "position": 13,
+      "position": 17,
       "artist": "Familie Aschenwald",
       "title": "Weihnachten Mit Dir",
       "plays": 2,
       "previous_position": 112,
-      "movement": 99,
+      "movement": 95,
       "trend": "up"
     },
     {
-      "position": 14,
+      "position": 18,
       "artist": "Feelissa",
       "title": "Die Maske Fällt",
       "plays": 2,
@@ -133,7 +169,7 @@
       "trend": "new"
     },
     {
-      "position": 15,
+      "position": 19,
       "artist": "FeeLissa",
       "title": "Komm Mit Mir Nach Paris",
       "plays": 2,
@@ -142,49 +178,13 @@
       "trend": "new"
     },
     {
-      "position": 16,
+      "position": 20,
       "artist": "GR",
       "title": "ID",
       "plays": 2,
       "previous_position": 80,
-      "movement": 64,
+      "movement": 60,
       "trend": "up"
-    },
-    {
-      "position": 17,
-      "artist": "Hot Chocolate",
-      "title": "You Sexy Thing",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 18,
-      "artist": "Jasa",
-      "title": "Lichtermeer",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 19,
-      "artist": "Laura Branigan",
-      "title": "Self Control",
-      "plays": 2,
-      "previous_position": 125,
-      "movement": 106,
-      "trend": "up"
-    },
-    {
-      "position": 20,
-      "artist": "Liane & Reiner Kirsten",
-      "title": "Weihnachtsmedley",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
     }
   ]
 }
