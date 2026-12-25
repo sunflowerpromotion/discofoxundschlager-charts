@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W52",
   "previous_week": "2026-W51",
-  "updated": "2026-12-24T23:46:51.439394+00:00",
+  "updated": "2026-12-25T03:26:22.872132+00:00",
   "charts": [
     {
       "position": 1,
@@ -152,15 +152,24 @@
     },
     {
       "position": 17,
+      "artist": "Jasa",
+      "title": "Lichtermeer",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 18,
       "artist": "Laura Branigan",
       "title": "Self Control",
       "plays": 2,
       "previous_position": 125,
-      "movement": 108,
+      "movement": 107,
       "trend": "up"
     },
     {
-      "position": 18,
+      "position": 19,
       "artist": "Liane & Reiner Kirsten",
       "title": "Weihnachtsmedley",
       "plays": 2,
@@ -169,22 +178,13 @@
       "trend": "new"
     },
     {
-      "position": 19,
+      "position": 20,
       "artist": "Manfred Fartek",
       "title": "Bevor's Zu Spät Ist",
       "plays": 2,
       "previous_position": null,
       "movement": null,
       "trend": "new"
-    },
-    {
-      "position": 20,
-      "artist": "Maria Da Vinci",
-      "title": "Solo Tu",
-      "plays": 2,
-      "previous_position": 135,
-      "movement": 115,
-      "trend": "up"
     }
   ]
 }
