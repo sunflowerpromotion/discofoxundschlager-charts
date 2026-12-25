@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W52",
   "previous_week": "2026-W51",
-  "updated": "2026-12-25T10:57:12.228349+00:00",
+  "updated": "2026-12-25T17:30:14.926828+00:00",
   "charts": [
     {
       "position": 1,
@@ -134,15 +134,24 @@
     },
     {
       "position": 15,
+      "artist": "FeeLissa",
+      "title": "Komm Mit Mir Nach Paris",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 16,
       "artist": "GR",
       "title": "ID",
       "plays": 2,
       "previous_position": 80,
-      "movement": 65,
+      "movement": 64,
       "trend": "up"
     },
     {
-      "position": 16,
+      "position": 17,
       "artist": "Hot Chocolate",
       "title": "You Sexy Thing",
       "plays": 2,
@@ -151,7 +160,7 @@
       "trend": "new"
     },
     {
-      "position": 17,
+      "position": 18,
       "artist": "Jasa",
       "title": "Lichtermeer",
       "plays": 2,
@@ -160,27 +169,18 @@
       "trend": "new"
     },
     {
-      "position": 18,
+      "position": 19,
       "artist": "Laura Branigan",
       "title": "Self Control",
       "plays": 2,
       "previous_position": 125,
-      "movement": 107,
+      "movement": 106,
       "trend": "up"
     },
     {
-      "position": 19,
+      "position": 20,
       "artist": "Liane & Reiner Kirsten",
       "title": "Weihnachtsmedley",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 20,
-      "artist": "Manfred Fartek",
-      "title": "Bevor's Zu Spät Ist",
       "plays": 2,
       "previous_position": null,
       "movement": null,
