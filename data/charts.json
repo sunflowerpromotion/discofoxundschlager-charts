@@ -2,189 +2,99 @@
   "station": "discofoxundschlager",
   "station_url": "https://laut.fm/discofoxundschlager",
   "title": "Discofox & Schlager Charts",
-  "week": "2026-W52",
-  "previous_week": "2026-W51",
-  "updated": "2026-12-27T20:30:58.923125+00:00",
+  "week": "2026-W53",
+  "previous_week": "2026-W52",
+  "updated": "2026-12-28T00:10:47.958211+00:00",
   "charts": [
     {
       "position": 1,
-      "artist": "Eruption",
-      "title": "I Can't Stand The Rain",
-      "plays": 4,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
+      "artist": "Beatrice Egli",
+      "title": "Kleiner Stern",
+      "plays": 1,
+      "previous_position": 37,
+      "movement": 36,
+      "trend": "up"
     },
     {
       "position": 2,
-      "artist": "Maria Da Vinci",
-      "title": "Solo Tu",
-      "plays": 4,
-      "previous_position": 135,
-      "movement": 133,
+      "artist": "Ella Endlich",
+      "title": "Küss Mich, Halt Mich, Lieb Mich",
+      "plays": 1,
+      "previous_position": 144,
+      "movement": 142,
       "trend": "up"
     },
     {
       "position": 3,
-      "artist": "Agatha Singer",
-      "title": "König & Königin",
-      "plays": 3,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
+      "artist": "Familie Aschenwald",
+      "title": "Weihnachten Mit Dir",
+      "plays": 1,
+      "previous_position": 36,
+      "movement": 33,
+      "trend": "up"
     },
     {
       "position": 4,
-      "artist": "Alicia Bridges",
-      "title": "I Love The Nightlife",
-      "plays": 3,
+      "artist": "FERREZ",
+      "title": "Weihnachtslicht",
+      "plays": 1,
       "previous_position": null,
       "movement": null,
       "trend": "new"
     },
     {
       "position": 5,
-      "artist": "Denise Blum",
-      "title": "Jung, Wild & Frei",
-      "plays": 3,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
+      "artist": "Liane & Reiner Kirsten",
+      "title": "Weihnachtsmedley",
+      "plays": 1,
+      "previous_position": 34,
+      "movement": 29,
+      "trend": "up"
     },
     {
       "position": 6,
-      "artist": "Diana Amft & Markus Luca",
-      "title": "Mensch Ärgere Dich Nicht",
-      "plays": 3,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
+      "artist": "Nizzabeat",
+      "title": "Lichter An",
+      "plays": 1,
+      "previous_position": 113,
+      "movement": 107,
+      "trend": "up"
     },
     {
       "position": 7,
-      "artist": "Edison Lighthouse",
-      "title": "Love Grows Where Rosemary Goes",
-      "plays": 3,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
+      "artist": "Oswald Sattler",
+      "title": "Dann Träumt Sie Von Weißer Weihnacht",
+      "plays": 1,
+      "previous_position": 57,
+      "movement": 50,
+      "trend": "up"
     },
     {
       "position": 8,
-      "artist": "Hot Chocolate",
-      "title": "You Sexy Thing",
-      "plays": 3,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
+      "artist": "Ramona Martiness",
+      "title": "Das Christkind Gibt Es Doch",
+      "plays": 1,
+      "previous_position": 109,
+      "movement": 101,
+      "trend": "up"
     },
     {
       "position": 9,
-      "artist": "Nancy Damm",
-      "title": "Endlich Hab Ich Mich Gefunden",
-      "plays": 3,
-      "previous_position": 138,
-      "movement": 129,
+      "artist": "Spielberg",
+      "title": "Weihnachten In Familie",
+      "plays": 1,
+      "previous_position": 143,
+      "movement": 134,
       "trend": "up"
     },
     {
       "position": 10,
-      "artist": "Nicole Conring",
-      "title": "Wenn Worte Fehlen",
-      "plays": 3,
-      "previous_position": 134,
-      "movement": 124,
+      "artist": "Steffi Fester & Sandra Pucher",
+      "title": "Weihnachtszeit",
+      "plays": 1,
+      "previous_position": 141,
+      "movement": 131,
       "trend": "up"
-    },
-    {
-      "position": 11,
-      "artist": "Patricia Vivanco & Merkur",
-      "title": "Weißt Du Eigentlich Warum",
-      "plays": 3,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 12,
-      "artist": "Yvonne Elliman",
-      "title": "If I Can't Have You",
-      "plays": 3,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 13,
-      "artist": "Ace Of Base",
-      "title": "All That She Wants",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 14,
-      "artist": "Aldo Lesina",
-      "title": "Its Long Ago",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 15,
-      "artist": "Andre Busse",
-      "title": "Wenn Ein Stern Vom Himmel Fällt",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 16,
-      "artist": "Andreas Kuhne",
-      "title": "Eiseskälte",
-      "plays": 2,
-      "previous_position": 140,
-      "movement": 124,
-      "trend": "up"
-    },
-    {
-      "position": 17,
-      "artist": "Ansgar Deters",
-      "title": "Vielleicht Nicht Jetzt Doch Irgendwann",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 18,
-      "artist": "Beatrice Egli",
-      "title": "Kleiner Stern",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 19,
-      "artist": "Belinda Carlisle",
-      "title": "La Luna",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
-    },
-    {
-      "position": 20,
-      "artist": "Billy Ocean",
-      "title": "Lover Boy",
-      "plays": 2,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
     }
   ]
 }
