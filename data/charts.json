@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W53",
   "previous_week": "2026-W52",
-  "updated": "2026-12-29T16:29:46.228209+00:00",
+  "updated": "2026-12-29T22:20:20.703197+00:00",
   "charts": [
     {
       "position": 1,
@@ -134,57 +134,57 @@
     },
     {
       "position": 15,
-      "artist": "Blondie",
-      "title": "Atomic",
+      "artist": "Bay City Rollers",
+      "title": "Saturday Night",
       "plays": 1,
-      "previous_position": 23,
-      "movement": 8,
+      "previous_position": 189,
+      "movement": 174,
       "trend": "up"
     },
     {
       "position": 16,
-      "artist": "Diana Amft & Markus Luca",
-      "title": "Mensch Ärgere Dich Nicht",
+      "artist": "Blondie",
+      "title": "Atomic",
       "plays": 1,
-      "previous_position": 5,
-      "movement": -11,
-      "trend": "down"
+      "previous_position": 23,
+      "movement": 7,
+      "trend": "up"
     },
     {
       "position": 17,
-      "artist": "Die Fernsehschatztruhe feat. Tanja Bachmeir",
-      "title": "Türkischer Apfeltee",
+      "artist": "Bob Seger",
+      "title": "Still The Same",
       "plays": 1,
-      "previous_position": 175,
-      "movement": 158,
+      "previous_position": 106,
+      "movement": 89,
       "trend": "up"
     },
     {
       "position": 18,
-      "artist": "Elke",
-      "title": "Weihnachten Zu Haus",
-      "plays": 1,
-      "previous_position": 35,
-      "movement": 17,
-      "trend": "up"
-    },
-    {
-      "position": 19,
-      "artist": "Ella Endlich",
-      "title": "Küss Mich, Halt Mich, Lieb Mich",
-      "plays": 1,
-      "previous_position": 144,
-      "movement": 125,
-      "trend": "up"
-    },
-    {
-      "position": 20,
-      "artist": "FERREZ",
-      "title": "Weihnachtslicht",
+      "artist": "David Dundas",
+      "title": "Jeans On",
       "plays": 1,
       "previous_position": null,
       "movement": null,
       "trend": "new"
+    },
+    {
+      "position": 19,
+      "artist": "Diana Amft & Markus Luca",
+      "title": "Mensch Ärgere Dich Nicht",
+      "plays": 1,
+      "previous_position": 5,
+      "movement": -14,
+      "trend": "down"
+    },
+    {
+      "position": 20,
+      "artist": "Die Fernsehschatztruhe feat. Tanja Bachmeir",
+      "title": "Türkischer Apfeltee",
+      "plays": 1,
+      "previous_position": 175,
+      "movement": 155,
+      "trend": "up"
     }
   ]
 }
