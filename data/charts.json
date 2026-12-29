@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W53",
   "previous_week": "2026-W52",
-  "updated": "2026-12-29T08:08:41.245350+00:00",
+  "updated": "2026-12-29T16:29:46.228209+00:00",
   "charts": [
     {
       "position": 1,
@@ -89,24 +89,33 @@
     },
     {
       "position": 10,
-      "artist": "Whitney Houston",
-      "title": "How Will I Know",
+      "artist": "Tanja Lasch",
+      "title": "Zimmer 17",
       "plays": 2,
-      "previous_position": 136,
-      "movement": 126,
+      "previous_position": 41,
+      "movement": 31,
       "trend": "up"
     },
     {
       "position": 11,
-      "artist": "Ace Of Base",
-      "title": "All That She Wants",
-      "plays": 1,
-      "previous_position": 24,
-      "movement": 13,
+      "artist": "Whitney Houston",
+      "title": "How Will I Know",
+      "plays": 2,
+      "previous_position": 136,
+      "movement": 125,
       "trend": "up"
     },
     {
       "position": 12,
+      "artist": "Ace Of Base",
+      "title": "All That She Wants",
+      "plays": 1,
+      "previous_position": 24,
+      "movement": 12,
+      "trend": "up"
+    },
+    {
+      "position": 13,
       "artist": "Andre Busse",
       "title": "Merry X-Mas (Frohe Weihnacht)",
       "plays": 1,
@@ -115,76 +124,67 @@
       "trend": "new"
     },
     {
-      "position": 13,
+      "position": 14,
       "artist": "Baby's Gang",
       "title": "Happy Song",
       "plays": 1,
       "previous_position": 157,
-      "movement": 144,
-      "trend": "up"
-    },
-    {
-      "position": 14,
-      "artist": "Blondie",
-      "title": "Atomic",
-      "plays": 1,
-      "previous_position": 23,
-      "movement": 9,
+      "movement": 143,
       "trend": "up"
     },
     {
       "position": 15,
-      "artist": "Die Fernsehschatztruhe feat. Tanja Bachmeir",
-      "title": "Türkischer Apfeltee",
+      "artist": "Blondie",
+      "title": "Atomic",
       "plays": 1,
-      "previous_position": 175,
-      "movement": 160,
+      "previous_position": 23,
+      "movement": 8,
       "trend": "up"
     },
     {
       "position": 16,
-      "artist": "Elke",
-      "title": "Weihnachten Zu Haus",
+      "artist": "Diana Amft & Markus Luca",
+      "title": "Mensch Ärgere Dich Nicht",
       "plays": 1,
-      "previous_position": 35,
-      "movement": 19,
-      "trend": "up"
+      "previous_position": 5,
+      "movement": -11,
+      "trend": "down"
     },
     {
       "position": 17,
-      "artist": "Ella Endlich",
-      "title": "Küss Mich, Halt Mich, Lieb Mich",
+      "artist": "Die Fernsehschatztruhe feat. Tanja Bachmeir",
+      "title": "Türkischer Apfeltee",
       "plays": 1,
-      "previous_position": 144,
-      "movement": 127,
+      "previous_position": 175,
+      "movement": 158,
       "trend": "up"
     },
     {
       "position": 18,
+      "artist": "Elke",
+      "title": "Weihnachten Zu Haus",
+      "plays": 1,
+      "previous_position": 35,
+      "movement": 17,
+      "trend": "up"
+    },
+    {
+      "position": 19,
+      "artist": "Ella Endlich",
+      "title": "Küss Mich, Halt Mich, Lieb Mich",
+      "plays": 1,
+      "previous_position": 144,
+      "movement": 125,
+      "trend": "up"
+    },
+    {
+      "position": 20,
       "artist": "FERREZ",
       "title": "Weihnachtslicht",
       "plays": 1,
       "previous_position": null,
       "movement": null,
       "trend": "new"
-    },
-    {
-      "position": 19,
-      "artist": "Fine Young Canibals",
-      "title": "She Drives Me Crazy",
-      "plays": 1,
-      "previous_position": 134,
-      "movement": 115,
-      "trend": "up"
-    },
-    {
-      "position": 20,
-      "artist": "Frank Seiffert",
-      "title": "Irgendwann",
-      "plays": 1,
-      "previous_position": 96,
-      "movement": 76,
-      "trend": "up"
     }
   ]
 }
