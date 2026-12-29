@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W53",
   "previous_week": "2026-W52",
-  "updated": "2026-12-29T01:02:42.200808+00:00",
+  "updated": "2026-12-29T08:08:41.245350+00:00",
   "charts": [
     {
       "position": 1,
@@ -17,42 +17,96 @@
     },
     {
       "position": 2,
-      "artist": "Familie Aschenwald",
-      "title": "Weihnachten Mit Dir",
+      "artist": "Belinda Carlisle",
+      "title": "La Luna",
       "plays": 2,
-      "previous_position": 36,
-      "movement": 34,
+      "previous_position": 27,
+      "movement": 25,
       "trend": "up"
     },
     {
       "position": 3,
-      "artist": "Liane & Reiner Kirsten",
-      "title": "Weihnachtsmedley",
+      "artist": "Boney M.",
+      "title": "Going Back West",
       "plays": 2,
-      "previous_position": 34,
-      "movement": 31,
+      "previous_position": 103,
+      "movement": 100,
       "trend": "up"
     },
     {
       "position": 4,
-      "artist": "Spielberg",
-      "title": "Weihnachten In Familie",
+      "artist": "DJ Bobo",
+      "title": "Love Is All Around",
       "plays": 2,
-      "previous_position": 143,
-      "movement": 139,
+      "previous_position": 102,
+      "movement": 98,
       "trend": "up"
     },
     {
       "position": 5,
-      "artist": "Ace Of Base",
-      "title": "All That She Wants",
-      "plays": 1,
-      "previous_position": 24,
-      "movement": 19,
+      "artist": "Familie Aschenwald",
+      "title": "Weihnachten Mit Dir",
+      "plays": 2,
+      "previous_position": 36,
+      "movement": 31,
       "trend": "up"
     },
     {
       "position": 6,
+      "artist": "Gazebo",
+      "title": "Lunatic",
+      "plays": 2,
+      "previous_position": 123,
+      "movement": 117,
+      "trend": "up"
+    },
+    {
+      "position": 7,
+      "artist": "Laura Branigan",
+      "title": "Self Control",
+      "plays": 2,
+      "previous_position": 45,
+      "movement": 38,
+      "trend": "up"
+    },
+    {
+      "position": 8,
+      "artist": "Liane & Reiner Kirsten",
+      "title": "Weihnachtsmedley",
+      "plays": 2,
+      "previous_position": 34,
+      "movement": 26,
+      "trend": "up"
+    },
+    {
+      "position": 9,
+      "artist": "Spielberg",
+      "title": "Weihnachten In Familie",
+      "plays": 2,
+      "previous_position": 143,
+      "movement": 134,
+      "trend": "up"
+    },
+    {
+      "position": 10,
+      "artist": "Whitney Houston",
+      "title": "How Will I Know",
+      "plays": 2,
+      "previous_position": 136,
+      "movement": 126,
+      "trend": "up"
+    },
+    {
+      "position": 11,
+      "artist": "Ace Of Base",
+      "title": "All That She Wants",
+      "plays": 1,
+      "previous_position": 24,
+      "movement": 13,
+      "trend": "up"
+    },
+    {
+      "position": 12,
       "artist": "Andre Busse",
       "title": "Merry X-Mas (Frohe Weihnacht)",
       "plays": 1,
@@ -61,70 +115,52 @@
       "trend": "new"
     },
     {
-      "position": 7,
-      "artist": "Belinda Carlisle",
-      "title": "La Luna",
-      "plays": 1,
-      "previous_position": 27,
-      "movement": 20,
-      "trend": "up"
-    },
-    {
-      "position": 8,
-      "artist": "Blondie",
-      "title": "Atomic",
-      "plays": 1,
-      "previous_position": 23,
-      "movement": 15,
-      "trend": "up"
-    },
-    {
-      "position": 9,
-      "artist": "Boney M.",
-      "title": "Going Back West",
-      "plays": 1,
-      "previous_position": 103,
-      "movement": 94,
-      "trend": "up"
-    },
-    {
-      "position": 10,
-      "artist": "Die Fernsehschatztruhe feat. Tanja Bachmeir",
-      "title": "Türkischer Apfeltee",
-      "plays": 1,
-      "previous_position": 175,
-      "movement": 165,
-      "trend": "up"
-    },
-    {
-      "position": 11,
-      "artist": "DJ Bobo",
-      "title": "Love Is All Around",
-      "plays": 1,
-      "previous_position": 102,
-      "movement": 91,
-      "trend": "up"
-    },
-    {
-      "position": 12,
-      "artist": "Elke",
-      "title": "Weihnachten Zu Haus",
-      "plays": 1,
-      "previous_position": 35,
-      "movement": 23,
-      "trend": "up"
-    },
-    {
       "position": 13,
-      "artist": "Ella Endlich",
-      "title": "Küss Mich, Halt Mich, Lieb Mich",
+      "artist": "Baby's Gang",
+      "title": "Happy Song",
       "plays": 1,
-      "previous_position": 144,
-      "movement": 131,
+      "previous_position": 157,
+      "movement": 144,
       "trend": "up"
     },
     {
       "position": 14,
+      "artist": "Blondie",
+      "title": "Atomic",
+      "plays": 1,
+      "previous_position": 23,
+      "movement": 9,
+      "trend": "up"
+    },
+    {
+      "position": 15,
+      "artist": "Die Fernsehschatztruhe feat. Tanja Bachmeir",
+      "title": "Türkischer Apfeltee",
+      "plays": 1,
+      "previous_position": 175,
+      "movement": 160,
+      "trend": "up"
+    },
+    {
+      "position": 16,
+      "artist": "Elke",
+      "title": "Weihnachten Zu Haus",
+      "plays": 1,
+      "previous_position": 35,
+      "movement": 19,
+      "trend": "up"
+    },
+    {
+      "position": 17,
+      "artist": "Ella Endlich",
+      "title": "Küss Mich, Halt Mich, Lieb Mich",
+      "plays": 1,
+      "previous_position": 144,
+      "movement": 127,
+      "trend": "up"
+    },
+    {
+      "position": 18,
       "artist": "FERREZ",
       "title": "Weihnachtslicht",
       "plays": 1,
@@ -133,57 +169,21 @@
       "trend": "new"
     },
     {
-      "position": 15,
+      "position": 19,
       "artist": "Fine Young Canibals",
       "title": "She Drives Me Crazy",
       "plays": 1,
       "previous_position": 134,
-      "movement": 119,
-      "trend": "up"
-    },
-    {
-      "position": 16,
-      "artist": "Frank Seiffert",
-      "title": "Irgendwann",
-      "plays": 1,
-      "previous_position": 96,
-      "movement": 80,
-      "trend": "up"
-    },
-    {
-      "position": 17,
-      "artist": "Gazebo",
-      "title": "Lunatic",
-      "plays": 1,
-      "previous_position": 123,
-      "movement": 106,
-      "trend": "up"
-    },
-    {
-      "position": 18,
-      "artist": "Heino Mendoza",
-      "title": "Liebe Kann Doch So Schön Sein",
-      "plays": 1,
-      "previous_position": 115,
-      "movement": 97,
-      "trend": "up"
-    },
-    {
-      "position": 19,
-      "artist": "Jan Simon",
-      "title": "Leb, Leb Deinen Traum",
-      "plays": 1,
-      "previous_position": 114,
-      "movement": 95,
+      "movement": 115,
       "trend": "up"
     },
     {
       "position": 20,
-      "artist": "Jenny van Bree",
-      "title": "Lieber Weihnachtsmann",
+      "artist": "Frank Seiffert",
+      "title": "Irgendwann",
       "plays": 1,
-      "previous_position": 111,
-      "movement": 91,
+      "previous_position": 96,
+      "movement": 76,
       "trend": "up"
     }
   ]
