@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W53",
   "previous_week": "2026-W52",
-  "updated": "2026-12-30T02:49:12.958502+00:00",
+  "updated": "2026-12-30T09:58:34.251664+00:00",
   "charts": [
     {
       "position": 1,
@@ -80,42 +80,51 @@
     },
     {
       "position": 9,
-      "artist": "Spielberg",
-      "title": "Weihnachten In Familie",
+      "artist": "Mike Mareen",
+      "title": "Lost In Space",
       "plays": 2,
-      "previous_position": 143,
-      "movement": 134,
+      "previous_position": 155,
+      "movement": 146,
       "trend": "up"
     },
     {
       "position": 10,
-      "artist": "Tanja Lasch",
-      "title": "Zimmer 17",
+      "artist": "Spielberg",
+      "title": "Weihnachten In Familie",
       "plays": 2,
-      "previous_position": 41,
-      "movement": 31,
+      "previous_position": 143,
+      "movement": 133,
       "trend": "up"
     },
     {
       "position": 11,
-      "artist": "Whitney Houston",
-      "title": "How Will I Know",
+      "artist": "Tanja Lasch",
+      "title": "Zimmer 17",
       "plays": 2,
-      "previous_position": 136,
-      "movement": 125,
+      "previous_position": 41,
+      "movement": 30,
       "trend": "up"
     },
     {
       "position": 12,
-      "artist": "Ace Of Base",
-      "title": "All That She Wants",
-      "plays": 1,
-      "previous_position": 24,
-      "movement": 12,
+      "artist": "Whitney Houston",
+      "title": "How Will I Know",
+      "plays": 2,
+      "previous_position": 136,
+      "movement": 124,
       "trend": "up"
     },
     {
       "position": 13,
+      "artist": "Ace Of Base",
+      "title": "All That She Wants",
+      "plays": 1,
+      "previous_position": 24,
+      "movement": 11,
+      "trend": "up"
+    },
+    {
+      "position": 14,
       "artist": "Andre Busse",
       "title": "Merry X-Mas (Frohe Weihnacht)",
       "plays": 1,
@@ -124,66 +133,57 @@
       "trend": "new"
     },
     {
-      "position": 14,
+      "position": 15,
       "artist": "Baby's Gang",
       "title": "Happy Song",
       "plays": 1,
       "previous_position": 157,
-      "movement": 143,
-      "trend": "up"
-    },
-    {
-      "position": 15,
-      "artist": "Bay City Rollers",
-      "title": "Saturday Night",
-      "plays": 1,
-      "previous_position": 189,
-      "movement": 174,
+      "movement": 142,
       "trend": "up"
     },
     {
       "position": 16,
-      "artist": "Blondie",
-      "title": "Atomic",
+      "artist": "Bay City Rollers",
+      "title": "Saturday Night",
       "plays": 1,
-      "previous_position": 23,
-      "movement": 7,
+      "previous_position": 189,
+      "movement": 173,
       "trend": "up"
     },
     {
       "position": 17,
-      "artist": "Bob Seger",
-      "title": "Still The Same",
+      "artist": "Blondie",
+      "title": "Atomic",
       "plays": 1,
-      "previous_position": 106,
-      "movement": 89,
+      "previous_position": 23,
+      "movement": 6,
       "trend": "up"
     },
     {
       "position": 18,
-      "artist": "David Dundas",
-      "title": "Jeans On",
+      "artist": "Bob Seger",
+      "title": "Still The Same",
       "plays": 1,
-      "previous_position": null,
-      "movement": null,
-      "trend": "new"
+      "previous_position": 106,
+      "movement": 88,
+      "trend": "up"
     },
     {
       "position": 19,
-      "artist": "Diana Amft & Markus Luca",
-      "title": "Mensch Ärgere Dich Nicht",
+      "artist": "Captain Apollo",
+      "title": "Behind The Clouds",
       "plays": 1,
-      "previous_position": 5,
-      "movement": -14,
-      "trend": "down"
+      "previous_position": 154,
+      "movement": 135,
+      "trend": "up"
     },
     {
       "position": 20,
-      "artist": "Die Fernsehschatztruhe feat. Tanja Bachmeir",
-      "title": "Türkischer Apfeltee",
+      "artist": "Casanova",
+      "title": "In My World Of Love",
       "plays": 1,
-      "previous_position": 175,
-      "movement": 155,
+      "previous_position": 73,
+      "movement": 53,
       "trend": "up"
     }
   ]
