@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W53",
   "previous_week": "2026-W52",
-  "updated": "2026-12-30T09:58:34.251664+00:00",
+  "updated": "2026-12-30T17:31:05.862121+00:00",
   "charts": [
     {
       "position": 1,
@@ -62,69 +62,87 @@
     },
     {
       "position": 7,
+      "artist": "Jenny van Bree",
+      "title": "Wieso, Weshalb, Warum",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 8,
       "artist": "Laura Branigan",
       "title": "Self Control",
       "plays": 2,
       "previous_position": 45,
-      "movement": 38,
-      "trend": "up"
-    },
-    {
-      "position": 8,
-      "artist": "Liane & Reiner Kirsten",
-      "title": "Weihnachtsmedley",
-      "plays": 2,
-      "previous_position": 34,
-      "movement": 26,
+      "movement": 37,
       "trend": "up"
     },
     {
       "position": 9,
-      "artist": "Mike Mareen",
-      "title": "Lost In Space",
+      "artist": "Liane & Reiner Kirsten",
+      "title": "Weihnachtsmedley",
       "plays": 2,
-      "previous_position": 155,
-      "movement": 146,
+      "previous_position": 34,
+      "movement": 25,
       "trend": "up"
     },
     {
       "position": 10,
-      "artist": "Spielberg",
-      "title": "Weihnachten In Familie",
+      "artist": "Merkur",
+      "title": "Wer Ist Jetzt Dieser Jürgen",
       "plays": 2,
-      "previous_position": 143,
-      "movement": 133,
+      "previous_position": 174,
+      "movement": 164,
       "trend": "up"
     },
     {
       "position": 11,
-      "artist": "Tanja Lasch",
-      "title": "Zimmer 17",
+      "artist": "Mike Mareen",
+      "title": "Lost In Space",
       "plays": 2,
-      "previous_position": 41,
-      "movement": 30,
+      "previous_position": 155,
+      "movement": 144,
       "trend": "up"
     },
     {
       "position": 12,
-      "artist": "Whitney Houston",
-      "title": "How Will I Know",
+      "artist": "Spielberg",
+      "title": "Weihnachten In Familie",
       "plays": 2,
-      "previous_position": 136,
-      "movement": 124,
+      "previous_position": 143,
+      "movement": 131,
       "trend": "up"
     },
     {
       "position": 13,
-      "artist": "Ace Of Base",
-      "title": "All That She Wants",
-      "plays": 1,
-      "previous_position": 24,
-      "movement": 11,
+      "artist": "Tanja Lasch",
+      "title": "Zimmer 17",
+      "plays": 2,
+      "previous_position": 41,
+      "movement": 28,
       "trend": "up"
     },
     {
       "position": 14,
+      "artist": "Whitney Houston",
+      "title": "How Will I Know",
+      "plays": 2,
+      "previous_position": 136,
+      "movement": 122,
+      "trend": "up"
+    },
+    {
+      "position": 15,
+      "artist": "Ace Of Base",
+      "title": "All That She Wants",
+      "plays": 1,
+      "previous_position": 24,
+      "movement": 9,
+      "trend": "up"
+    },
+    {
+      "position": 16,
       "artist": "Andre Busse",
       "title": "Merry X-Mas (Frohe Weihnacht)",
       "plays": 1,
@@ -133,57 +151,39 @@
       "trend": "new"
     },
     {
-      "position": 15,
-      "artist": "Baby's Gang",
-      "title": "Happy Song",
-      "plays": 1,
-      "previous_position": 157,
-      "movement": 142,
-      "trend": "up"
-    },
-    {
-      "position": 16,
-      "artist": "Bay City Rollers",
-      "title": "Saturday Night",
-      "plays": 1,
-      "previous_position": 189,
-      "movement": 173,
-      "trend": "up"
-    },
-    {
       "position": 17,
-      "artist": "Blondie",
-      "title": "Atomic",
+      "artist": "Andreas Kuhne",
+      "title": "Eiseskälte",
       "plays": 1,
-      "previous_position": 23,
-      "movement": 6,
+      "previous_position": 56,
+      "movement": 39,
       "trend": "up"
     },
     {
       "position": 18,
-      "artist": "Bob Seger",
-      "title": "Still The Same",
+      "artist": "Baby's Gang",
+      "title": "Happy Song",
       "plays": 1,
-      "previous_position": 106,
-      "movement": 88,
+      "previous_position": 157,
+      "movement": 139,
       "trend": "up"
     },
     {
       "position": 19,
-      "artist": "Captain Apollo",
-      "title": "Behind The Clouds",
+      "artist": "Bay City Rollers",
+      "title": "Saturday Night",
       "plays": 1,
-      "previous_position": 154,
-      "movement": 135,
+      "previous_position": 189,
+      "movement": 170,
       "trend": "up"
     },
     {
       "position": 20,
-      "artist": "Casanova",
-      "title": "In My World Of Love",
+      "artist": "Blondie",
+      "title": "Atomic",
       "plays": 1,
-      "previous_position": 73,
-      "movement": 53,
+      "previous_position": 23,
+      "movement": 3,
       "trend": "up"
     }
   ]
