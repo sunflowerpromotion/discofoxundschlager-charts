@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W53",
   "previous_week": "2026-W52",
-  "updated": "2026-12-31T03:18:53.478532+00:00",
+  "updated": "2026-12-31T11:16:52.100674+00:00",
   "charts": [
     {
       "position": 1,
@@ -71,24 +71,33 @@
     },
     {
       "position": 8,
-      "artist": "Gazebo",
-      "title": "Lunatic",
+      "artist": "G.G. Near",
+      "title": "Living In A Rom",
       "plays": 2,
-      "previous_position": 123,
-      "movement": 115,
+      "previous_position": 66,
+      "movement": 58,
       "trend": "up"
     },
     {
       "position": 9,
+      "artist": "Gazebo",
+      "title": "Lunatic",
+      "plays": 2,
+      "previous_position": 123,
+      "movement": 114,
+      "trend": "up"
+    },
+    {
+      "position": 10,
       "artist": "Hot Chocolate",
       "title": "You Sexy Thing",
       "plays": 2,
       "previous_position": 8,
-      "movement": -1,
+      "movement": -2,
       "trend": "down"
     },
     {
-      "position": 10,
+      "position": 11,
       "artist": "Jenny van Bree",
       "title": "Wieso, Weshalb, Warum",
       "plays": 2,
@@ -97,34 +106,34 @@
       "trend": "new"
     },
     {
-      "position": 11,
+      "position": 12,
       "artist": "Jonny Hill",
       "title": "Lass Das Alter Nicht Rein",
       "plays": 2,
       "previous_position": 147,
-      "movement": 136,
-      "trend": "up"
-    },
-    {
-      "position": 12,
-      "artist": "Laura Branigan",
-      "title": "Self Control",
-      "plays": 2,
-      "previous_position": 45,
-      "movement": 33,
+      "movement": 135,
       "trend": "up"
     },
     {
       "position": 13,
-      "artist": "Liane & Reiner Kirsten",
-      "title": "Weihnachtsmedley",
+      "artist": "Laura Branigan",
+      "title": "Self Control",
       "plays": 2,
-      "previous_position": 34,
-      "movement": 21,
+      "previous_position": 45,
+      "movement": 32,
       "trend": "up"
     },
     {
       "position": 14,
+      "artist": "Liane & Reiner Kirsten",
+      "title": "Weihnachtsmedley",
+      "plays": 2,
+      "previous_position": 34,
+      "movement": 20,
+      "trend": "up"
+    },
+    {
+      "position": 15,
       "artist": "Lisa Holtkamp",
       "title": "Zwei Leben",
       "plays": 2,
@@ -133,57 +142,48 @@
       "trend": "new"
     },
     {
-      "position": 15,
+      "position": 16,
       "artist": "Merkur",
       "title": "Wer Ist Jetzt Dieser Jürgen",
       "plays": 2,
       "previous_position": 174,
-      "movement": 159,
-      "trend": "up"
-    },
-    {
-      "position": 16,
-      "artist": "Mike Mareen",
-      "title": "Lost In Space",
-      "plays": 2,
-      "previous_position": 155,
-      "movement": 139,
+      "movement": 158,
       "trend": "up"
     },
     {
       "position": 17,
-      "artist": "Racey",
-      "title": "Lay Your Love On Me",
+      "artist": "Michael Bedford",
+      "title": "Tonight",
       "plays": 2,
-      "previous_position": 53,
-      "movement": 36,
+      "previous_position": 156,
+      "movement": 139,
       "trend": "up"
     },
     {
       "position": 18,
-      "artist": "Shirley & Company",
-      "title": "Shame, Shame, Shame",
+      "artist": "Mike Mareen",
+      "title": "Lost In Space",
       "plays": 2,
-      "previous_position": 187,
-      "movement": 169,
+      "previous_position": 155,
+      "movement": 137,
       "trend": "up"
     },
     {
       "position": 19,
-      "artist": "Spielberg",
-      "title": "Weihnachten In Familie",
+      "artist": "Racey",
+      "title": "Lay Your Love On Me",
       "plays": 2,
-      "previous_position": 143,
-      "movement": 124,
+      "previous_position": 53,
+      "movement": 34,
       "trend": "up"
     },
     {
       "position": 20,
-      "artist": "Tanja Lasch",
-      "title": "Zimmer 17",
+      "artist": "Ralphy Grey, HyenaXXL & 4amLiam",
+      "title": "Midnight Breeze",
       "plays": 2,
-      "previous_position": 41,
-      "movement": 21,
+      "previous_position": 169,
+      "movement": 149,
       "trend": "up"
     }
   ]
