@@ -4,46 +4,55 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W53",
   "previous_week": "2026-W52",
-  "updated": "2026-12-31T18:52:17.064427+00:00",
+  "updated": "2026-12-31T23:56:05.845996+00:00",
   "charts": [
     {
       "position": 1,
-      "artist": "Bay City Rollers",
-      "title": "Saturday Night",
-      "plays": 2,
-      "previous_position": 189,
-      "movement": 188,
+      "artist": "Beatrice Egli",
+      "title": "Kleiner Stern",
+      "plays": 3,
+      "previous_position": 37,
+      "movement": 36,
       "trend": "up"
     },
     {
       "position": 2,
-      "artist": "Beatrice Egli",
-      "title": "Kleiner Stern",
-      "plays": 2,
-      "previous_position": 37,
-      "movement": 35,
+      "artist": "Familie Aschenwald",
+      "title": "Weihnachten Mit Dir",
+      "plays": 3,
+      "previous_position": 36,
+      "movement": 34,
       "trend": "up"
     },
     {
       "position": 3,
-      "artist": "Belinda Carlisle",
-      "title": "La Luna",
+      "artist": "Bay City Rollers",
+      "title": "Saturday Night",
       "plays": 2,
-      "previous_position": 27,
-      "movement": 24,
+      "previous_position": 189,
+      "movement": 186,
       "trend": "up"
     },
     {
       "position": 4,
-      "artist": "Boney M.",
-      "title": "Going Back West",
+      "artist": "Belinda Carlisle",
+      "title": "La Luna",
       "plays": 2,
-      "previous_position": 103,
-      "movement": 99,
+      "previous_position": 27,
+      "movement": 23,
       "trend": "up"
     },
     {
       "position": 5,
+      "artist": "Boney M.",
+      "title": "Going Back West",
+      "plays": 2,
+      "previous_position": 103,
+      "movement": 98,
+      "trend": "up"
+    },
+    {
+      "position": 6,
       "artist": "David Dundas",
       "title": "Jeans On",
       "plays": 2,
@@ -52,21 +61,12 @@
       "trend": "new"
     },
     {
-      "position": 6,
+      "position": 7,
       "artist": "DJ Bobo",
       "title": "Love Is All Around",
       "plays": 2,
       "previous_position": 102,
-      "movement": 96,
-      "trend": "up"
-    },
-    {
-      "position": 7,
-      "artist": "Familie Aschenwald",
-      "title": "Weihnachten Mit Dir",
-      "plays": 2,
-      "previous_position": 36,
-      "movement": 29,
+      "movement": 95,
       "trend": "up"
     },
     {
@@ -99,6 +99,15 @@
     {
       "position": 11,
       "artist": "Jenny van Bree",
+      "title": "Lieber Weihnachtsmann",
+      "plays": 2,
+      "previous_position": 111,
+      "movement": 100,
+      "trend": "up"
+    },
+    {
+      "position": 12,
+      "artist": "Jenny van Bree",
       "title": "Wieso, Weshalb, Warum",
       "plays": 2,
       "previous_position": null,
@@ -106,34 +115,43 @@
       "trend": "new"
     },
     {
-      "position": 12,
-      "artist": "Jonny Hill",
-      "title": "Lass Das Alter Nicht Rein",
-      "plays": 2,
-      "previous_position": 147,
-      "movement": 135,
-      "trend": "up"
-    },
-    {
       "position": 13,
-      "artist": "Laura Branigan",
-      "title": "Self Control",
+      "artist": "Johannes Besendorfer",
+      "title": "A Weihnacht Wie Damals",
       "plays": 2,
-      "previous_position": 45,
-      "movement": 32,
+      "previous_position": 112,
+      "movement": 99,
       "trend": "up"
     },
     {
       "position": 14,
-      "artist": "Liane & Reiner Kirsten",
-      "title": "Weihnachtsmedley",
+      "artist": "Jonny Hill",
+      "title": "Lass Das Alter Nicht Rein",
       "plays": 2,
-      "previous_position": 34,
-      "movement": 20,
+      "previous_position": 147,
+      "movement": 133,
       "trend": "up"
     },
     {
       "position": 15,
+      "artist": "Laura Branigan",
+      "title": "Self Control",
+      "plays": 2,
+      "previous_position": 45,
+      "movement": 30,
+      "trend": "up"
+    },
+    {
+      "position": 16,
+      "artist": "Liane & Reiner Kirsten",
+      "title": "Weihnachtsmedley",
+      "plays": 2,
+      "previous_position": 34,
+      "movement": 18,
+      "trend": "up"
+    },
+    {
+      "position": 17,
       "artist": "Lisa Holtkamp",
       "title": "Zwei Leben",
       "plays": 2,
@@ -142,48 +160,30 @@
       "trend": "new"
     },
     {
-      "position": 16,
+      "position": 18,
       "artist": "Merkur",
       "title": "Wer Ist Jetzt Dieser Jürgen",
       "plays": 2,
       "previous_position": 174,
-      "movement": 158,
-      "trend": "up"
-    },
-    {
-      "position": 17,
-      "artist": "Michael Bedford",
-      "title": "Tonight",
-      "plays": 2,
-      "previous_position": 156,
-      "movement": 139,
-      "trend": "up"
-    },
-    {
-      "position": 18,
-      "artist": "Mike Mareen",
-      "title": "Lost In Space",
-      "plays": 2,
-      "previous_position": 155,
-      "movement": 137,
+      "movement": 156,
       "trend": "up"
     },
     {
       "position": 19,
-      "artist": "Racey",
-      "title": "Lay Your Love On Me",
+      "artist": "Michael Bedford",
+      "title": "Tonight",
       "plays": 2,
-      "previous_position": 53,
-      "movement": 34,
+      "previous_position": 156,
+      "movement": 137,
       "trend": "up"
     },
     {
       "position": 20,
-      "artist": "Ralphy Grey, HyenaXXL & 4amLiam",
-      "title": "Midnight Breeze",
+      "artist": "Mike Mareen",
+      "title": "Lost In Space",
       "plays": 2,
-      "previous_position": 169,
-      "movement": 149,
+      "previous_position": 155,
+      "movement": 135,
       "trend": "up"
     }
   ]
