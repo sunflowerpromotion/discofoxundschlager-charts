@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W53",
   "previous_week": "2026-W52",
-  "updated": "2027-01-01T05:27:07.200814+00:00",
+  "updated": "2027-01-01T13:52:50.773539+00:00",
   "charts": [
     {
       "position": 1,
@@ -62,33 +62,42 @@
     },
     {
       "position": 7,
+      "artist": "Anticappella",
+      "title": "Move Your Body",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 8,
       "artist": "Bay City Rollers",
       "title": "Saturday Night",
       "plays": 2,
       "previous_position": 189,
-      "movement": 182,
-      "trend": "up"
-    },
-    {
-      "position": 8,
-      "artist": "Belinda Carlisle",
-      "title": "La Luna",
-      "plays": 2,
-      "previous_position": 27,
-      "movement": 19,
+      "movement": 181,
       "trend": "up"
     },
     {
       "position": 9,
-      "artist": "Boney M.",
-      "title": "Going Back West",
+      "artist": "Belinda Carlisle",
+      "title": "La Luna",
       "plays": 2,
-      "previous_position": 103,
-      "movement": 94,
+      "previous_position": 27,
+      "movement": 18,
       "trend": "up"
     },
     {
       "position": 10,
+      "artist": "Boney M.",
+      "title": "Going Back West",
+      "plays": 2,
+      "previous_position": 103,
+      "movement": 93,
+      "trend": "up"
+    },
+    {
+      "position": 11,
       "artist": "David Dundas",
       "title": "Jeans On",
       "plays": 2,
@@ -97,43 +106,43 @@
       "trend": "new"
     },
     {
-      "position": 11,
+      "position": 12,
       "artist": "G.G. Near",
       "title": "Living In A Rom",
       "plays": 2,
       "previous_position": 66,
-      "movement": 55,
-      "trend": "up"
-    },
-    {
-      "position": 12,
-      "artist": "Gazebo",
-      "title": "Lunatic",
-      "plays": 2,
-      "previous_position": 123,
-      "movement": 111,
+      "movement": 54,
       "trend": "up"
     },
     {
       "position": 13,
+      "artist": "Gazebo",
+      "title": "Lunatic",
+      "plays": 2,
+      "previous_position": 123,
+      "movement": 110,
+      "trend": "up"
+    },
+    {
+      "position": 14,
       "artist": "Hot Chocolate",
       "title": "You Sexy Thing",
       "plays": 2,
       "previous_position": 8,
-      "movement": -5,
+      "movement": -6,
       "trend": "down"
     },
     {
-      "position": 14,
+      "position": 15,
       "artist": "Jenny van Bree",
       "title": "Lieber Weihnachtsmann",
       "plays": 2,
       "previous_position": 111,
-      "movement": 97,
+      "movement": 96,
       "trend": "up"
     },
     {
-      "position": 15,
+      "position": 16,
       "artist": "Jenny van Bree",
       "title": "Wieso, Weshalb, Warum",
       "plays": 2,
@@ -142,49 +151,40 @@
       "trend": "new"
     },
     {
-      "position": 16,
+      "position": 17,
       "artist": "Johannes Besendorfer",
       "title": "A Weihnacht Wie Damals",
       "plays": 2,
       "previous_position": 112,
-      "movement": 96,
-      "trend": "up"
-    },
-    {
-      "position": 17,
-      "artist": "Johannes Falk",
-      "title": "Heimweh",
-      "plays": 2,
-      "previous_position": 182,
-      "movement": 165,
+      "movement": 95,
       "trend": "up"
     },
     {
       "position": 18,
-      "artist": "Jonny Hill",
-      "title": "Lass Das Alter Nicht Rein",
+      "artist": "Johannes Falk",
+      "title": "Heimweh",
       "plays": 2,
-      "previous_position": 147,
-      "movement": 129,
+      "previous_position": 182,
+      "movement": 164,
       "trend": "up"
     },
     {
       "position": 19,
+      "artist": "Jonny Hill",
+      "title": "Lass Das Alter Nicht Rein",
+      "plays": 2,
+      "previous_position": 147,
+      "movement": 128,
+      "trend": "up"
+    },
+    {
+      "position": 20,
       "artist": "Junges Glueck",
       "title": "Einfach Nicht Besser",
       "plays": 2,
       "previous_position": null,
       "movement": null,
       "trend": "new"
-    },
-    {
-      "position": 20,
-      "artist": "Laura Branigan",
-      "title": "Self Control",
-      "plays": 2,
-      "previous_position": 45,
-      "movement": 25,
-      "trend": "up"
     }
   ]
 }
