@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W53",
   "previous_week": "2026-W52",
-  "updated": "2026-12-31T23:56:05.845996+00:00",
+  "updated": "2027-01-01T05:27:07.200814+00:00",
   "charts": [
     {
       "position": 1,
@@ -17,42 +17,78 @@
     },
     {
       "position": 2,
-      "artist": "Familie Aschenwald",
-      "title": "Weihnachten Mit Dir",
+      "artist": "DJ Bobo",
+      "title": "Love Is All Around",
       "plays": 3,
-      "previous_position": 36,
-      "movement": 34,
+      "previous_position": 102,
+      "movement": 100,
       "trend": "up"
     },
     {
       "position": 3,
-      "artist": "Bay City Rollers",
-      "title": "Saturday Night",
-      "plays": 2,
-      "previous_position": 189,
-      "movement": 186,
+      "artist": "Familie Aschenwald",
+      "title": "Weihnachten Mit Dir",
+      "plays": 3,
+      "previous_position": 36,
+      "movement": 33,
       "trend": "up"
     },
     {
       "position": 4,
-      "artist": "Belinda Carlisle",
-      "title": "La Luna",
-      "plays": 2,
-      "previous_position": 27,
-      "movement": 23,
-      "trend": "up"
+      "artist": "Lisa Holtkamp",
+      "title": "Zwei Leben",
+      "plays": 3,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     },
     {
       "position": 5,
-      "artist": "Boney M.",
-      "title": "Going Back West",
+      "artist": "Ace Of Base",
+      "title": "All That She Wants",
       "plays": 2,
-      "previous_position": 103,
-      "movement": 98,
+      "previous_position": 24,
+      "movement": 19,
       "trend": "up"
     },
     {
       "position": 6,
+      "artist": "Alin Coen",
+      "title": "Bis Bald",
+      "plays": 2,
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
+    },
+    {
+      "position": 7,
+      "artist": "Bay City Rollers",
+      "title": "Saturday Night",
+      "plays": 2,
+      "previous_position": 189,
+      "movement": 182,
+      "trend": "up"
+    },
+    {
+      "position": 8,
+      "artist": "Belinda Carlisle",
+      "title": "La Luna",
+      "plays": 2,
+      "previous_position": 27,
+      "movement": 19,
+      "trend": "up"
+    },
+    {
+      "position": 9,
+      "artist": "Boney M.",
+      "title": "Going Back West",
+      "plays": 2,
+      "previous_position": 103,
+      "movement": 94,
+      "trend": "up"
+    },
+    {
+      "position": 10,
       "artist": "David Dundas",
       "title": "Jeans On",
       "plays": 2,
@@ -61,52 +97,43 @@
       "trend": "new"
     },
     {
-      "position": 7,
-      "artist": "DJ Bobo",
-      "title": "Love Is All Around",
-      "plays": 2,
-      "previous_position": 102,
-      "movement": 95,
-      "trend": "up"
-    },
-    {
-      "position": 8,
+      "position": 11,
       "artist": "G.G. Near",
       "title": "Living In A Rom",
       "plays": 2,
       "previous_position": 66,
-      "movement": 58,
-      "trend": "up"
-    },
-    {
-      "position": 9,
-      "artist": "Gazebo",
-      "title": "Lunatic",
-      "plays": 2,
-      "previous_position": 123,
-      "movement": 114,
-      "trend": "up"
-    },
-    {
-      "position": 10,
-      "artist": "Hot Chocolate",
-      "title": "You Sexy Thing",
-      "plays": 2,
-      "previous_position": 8,
-      "movement": -2,
-      "trend": "down"
-    },
-    {
-      "position": 11,
-      "artist": "Jenny van Bree",
-      "title": "Lieber Weihnachtsmann",
-      "plays": 2,
-      "previous_position": 111,
-      "movement": 100,
+      "movement": 55,
       "trend": "up"
     },
     {
       "position": 12,
+      "artist": "Gazebo",
+      "title": "Lunatic",
+      "plays": 2,
+      "previous_position": 123,
+      "movement": 111,
+      "trend": "up"
+    },
+    {
+      "position": 13,
+      "artist": "Hot Chocolate",
+      "title": "You Sexy Thing",
+      "plays": 2,
+      "previous_position": 8,
+      "movement": -5,
+      "trend": "down"
+    },
+    {
+      "position": 14,
+      "artist": "Jenny van Bree",
+      "title": "Lieber Weihnachtsmann",
+      "plays": 2,
+      "previous_position": 111,
+      "movement": 97,
+      "trend": "up"
+    },
+    {
+      "position": 15,
       "artist": "Jenny van Bree",
       "title": "Wieso, Weshalb, Warum",
       "plays": 2,
@@ -115,75 +142,48 @@
       "trend": "new"
     },
     {
-      "position": 13,
+      "position": 16,
       "artist": "Johannes Besendorfer",
       "title": "A Weihnacht Wie Damals",
       "plays": 2,
       "previous_position": 112,
-      "movement": 99,
-      "trend": "up"
-    },
-    {
-      "position": 14,
-      "artist": "Jonny Hill",
-      "title": "Lass Das Alter Nicht Rein",
-      "plays": 2,
-      "previous_position": 147,
-      "movement": 133,
-      "trend": "up"
-    },
-    {
-      "position": 15,
-      "artist": "Laura Branigan",
-      "title": "Self Control",
-      "plays": 2,
-      "previous_position": 45,
-      "movement": 30,
-      "trend": "up"
-    },
-    {
-      "position": 16,
-      "artist": "Liane & Reiner Kirsten",
-      "title": "Weihnachtsmedley",
-      "plays": 2,
-      "previous_position": 34,
-      "movement": 18,
+      "movement": 96,
       "trend": "up"
     },
     {
       "position": 17,
-      "artist": "Lisa Holtkamp",
-      "title": "Zwei Leben",
+      "artist": "Johannes Falk",
+      "title": "Heimweh",
+      "plays": 2,
+      "previous_position": 182,
+      "movement": 165,
+      "trend": "up"
+    },
+    {
+      "position": 18,
+      "artist": "Jonny Hill",
+      "title": "Lass Das Alter Nicht Rein",
+      "plays": 2,
+      "previous_position": 147,
+      "movement": 129,
+      "trend": "up"
+    },
+    {
+      "position": 19,
+      "artist": "Junges Glueck",
+      "title": "Einfach Nicht Besser",
       "plays": 2,
       "previous_position": null,
       "movement": null,
       "trend": "new"
     },
     {
-      "position": 18,
-      "artist": "Merkur",
-      "title": "Wer Ist Jetzt Dieser Jürgen",
-      "plays": 2,
-      "previous_position": 174,
-      "movement": 156,
-      "trend": "up"
-    },
-    {
-      "position": 19,
-      "artist": "Michael Bedford",
-      "title": "Tonight",
-      "plays": 2,
-      "previous_position": 156,
-      "movement": 137,
-      "trend": "up"
-    },
-    {
       "position": 20,
-      "artist": "Mike Mareen",
-      "title": "Lost In Space",
+      "artist": "Laura Branigan",
+      "title": "Self Control",
       "plays": 2,
-      "previous_position": 155,
-      "movement": 135,
+      "previous_position": 45,
+      "movement": 25,
       "trend": "up"
     }
   ]
