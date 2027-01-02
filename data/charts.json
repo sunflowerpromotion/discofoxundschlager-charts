@@ -4,7 +4,7 @@
   "title": "Discofox & Schlager Charts",
   "week": "2026-W53",
   "previous_week": "2026-W52",
-  "updated": "2027-01-01T21:04:31.982436+00:00",
+  "updated": "2027-01-02T01:56:34.407443+00:00",
   "charts": [
     {
       "position": 1,
@@ -44,15 +44,24 @@
     },
     {
       "position": 5,
-      "artist": "Ace Of Base",
-      "title": "All That She Wants",
-      "plays": 2,
-      "previous_position": 24,
-      "movement": 19,
+      "artist": "Spielberg",
+      "title": "Weihnachten In Familie",
+      "plays": 3,
+      "previous_position": 143,
+      "movement": 138,
       "trend": "up"
     },
     {
       "position": 6,
+      "artist": "Ace Of Base",
+      "title": "All That She Wants",
+      "plays": 2,
+      "previous_position": 24,
+      "movement": 18,
+      "trend": "up"
+    },
+    {
+      "position": 7,
       "artist": "Alin Coen",
       "title": "Bis Bald",
       "plays": 2,
@@ -61,7 +70,7 @@
       "trend": "new"
     },
     {
-      "position": 7,
+      "position": 8,
       "artist": "Anticappella",
       "title": "Move Your Body",
       "plays": 2,
@@ -70,34 +79,34 @@
       "trend": "new"
     },
     {
-      "position": 8,
+      "position": 9,
       "artist": "Bay City Rollers",
       "title": "Saturday Night",
       "plays": 2,
       "previous_position": 189,
-      "movement": 181,
-      "trend": "up"
-    },
-    {
-      "position": 9,
-      "artist": "Belinda Carlisle",
-      "title": "La Luna",
-      "plays": 2,
-      "previous_position": 27,
-      "movement": 18,
+      "movement": 180,
       "trend": "up"
     },
     {
       "position": 10,
-      "artist": "Boney M.",
-      "title": "Going Back West",
+      "artist": "Belinda Carlisle",
+      "title": "La Luna",
       "plays": 2,
-      "previous_position": 103,
-      "movement": 93,
+      "previous_position": 27,
+      "movement": 17,
       "trend": "up"
     },
     {
       "position": 11,
+      "artist": "Boney M.",
+      "title": "Going Back West",
+      "plays": 2,
+      "previous_position": 103,
+      "movement": 92,
+      "trend": "up"
+    },
+    {
+      "position": 12,
       "artist": "David Dundas",
       "title": "Jeans On",
       "plays": 2,
@@ -106,85 +115,76 @@
       "trend": "new"
     },
     {
-      "position": 12,
-      "artist": "Exile",
-      "title": "Kiss You All Over",
-      "plays": 2,
-      "previous_position": 188,
-      "movement": 176,
-      "trend": "up"
-    },
-    {
       "position": 13,
-      "artist": "G.G. Near",
-      "title": "Living In A Rom",
+      "artist": "Ella Endlich",
+      "title": "Küss Mich, Halt Mich, Lieb Mich",
       "plays": 2,
-      "previous_position": 66,
-      "movement": 53,
+      "previous_position": 144,
+      "movement": 131,
       "trend": "up"
     },
     {
       "position": 14,
-      "artist": "Gazebo",
-      "title": "Lunatic",
+      "artist": "Exile",
+      "title": "Kiss You All Over",
       "plays": 2,
-      "previous_position": 123,
-      "movement": 109,
+      "previous_position": 188,
+      "movement": 174,
       "trend": "up"
     },
     {
       "position": 15,
-      "artist": "Hot Chocolate",
-      "title": "You Sexy Thing",
-      "plays": 2,
-      "previous_position": 8,
-      "movement": -7,
-      "trend": "down"
-    },
-    {
-      "position": 16,
-      "artist": "Jenny van Bree",
-      "title": "Lieber Weihnachtsmann",
-      "plays": 2,
-      "previous_position": 111,
-      "movement": 95,
-      "trend": "up"
-    },
-    {
-      "position": 17,
-      "artist": "Jenny van Bree",
-      "title": "Wieso, Weshalb, Warum",
+      "artist": "FERREZ",
+      "title": "Weihnachtslicht",
       "plays": 2,
       "previous_position": null,
       "movement": null,
       "trend": "new"
     },
     {
-      "position": 18,
-      "artist": "Johannes Besendorfer",
-      "title": "A Weihnacht Wie Damals",
+      "position": 16,
+      "artist": "G.G. Near",
+      "title": "Living In A Rom",
       "plays": 2,
-      "previous_position": 112,
-      "movement": 94,
+      "previous_position": 66,
+      "movement": 50,
       "trend": "up"
     },
     {
-      "position": 19,
-      "artist": "Johannes Falk",
-      "title": "Heimweh",
+      "position": 17,
+      "artist": "Gazebo",
+      "title": "Lunatic",
       "plays": 2,
-      "previous_position": 182,
-      "movement": 163,
+      "previous_position": 123,
+      "movement": 106,
+      "trend": "up"
+    },
+    {
+      "position": 18,
+      "artist": "Hot Chocolate",
+      "title": "You Sexy Thing",
+      "plays": 2,
+      "previous_position": 8,
+      "movement": -10,
+      "trend": "down"
+    },
+    {
+      "position": 19,
+      "artist": "Jenny van Bree",
+      "title": "Lieber Weihnachtsmann",
+      "plays": 2,
+      "previous_position": 111,
+      "movement": 92,
       "trend": "up"
     },
     {
       "position": 20,
-      "artist": "Jonny Hill",
-      "title": "Lass Das Alter Nicht Rein",
+      "artist": "Jenny van Bree",
+      "title": "Wieso, Weshalb, Warum",
       "plays": 2,
-      "previous_position": 147,
-      "movement": 127,
-      "trend": "up"
+      "previous_position": null,
+      "movement": null,
+      "trend": "new"
     }
   ]
 }
